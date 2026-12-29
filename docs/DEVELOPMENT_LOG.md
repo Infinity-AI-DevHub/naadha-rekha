@@ -1,5 +1,7 @@
 # Development activity
 
+- NR-002 added the 1.45-second CSS-only concert intro using the existing Sinhala wordmark. The intro lets pointer input pass through and skips display when reduced motion is requested. Headless Chrome validated 1154 × 954 and 390 × 844 layouts, automatic dismissal and reduced-motion behavior.
+
 ## 2026-12-29
 
 - NR-004 recorded the approved hold and late-payment defaults, added the three-table MySQL foundation and internal reservation repository, and verified final-ticket, duplicate replay and expiry races against MySQL 8.4.11. Added eight integrity and reliability documents and a separate isolated SQL proof. Checkout, worker wiring, production migrations and payment integration remain pending. See [Reliability testing](RELIABILITY_TESTING.md).

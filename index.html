@@ -829,9 +829,59 @@ section{scroll-margin-top:82px}
   .mobile-ticket-bar .button{width:min(100%,420px)}
   .launch-demo .concert-footer{padding-bottom:110px}
 }
+.concert-preloader{display:none}
+@media(prefers-reduced-motion:no-preference){
+  .concert-preloader{
+    display:grid;position:fixed;inset:0;z-index:2147483647;place-items:center;overflow:hidden;pointer-events:none;
+    background:radial-gradient(ellipse at 50% 48%,#452017,#180d0c 46%,#0c0606 78%);
+    animation:concert-preloader-exit 1.45s ease-in-out both;
+  }
+  body:has(:focus-visible) .concert-preloader{display:none}
+  .concert-preloader-emblem{
+    position:relative;isolation:isolate;display:grid;justify-items:center;gap:15px;padding:32px 20px;
+    animation:concert-preloader-emblem .72s cubic-bezier(.18,.8,.28,1) both;
+  }
+  .concert-preloader-emblem::before,.concert-preloader-emblem::after{
+    content:"";position:absolute;z-index:-1;inset:50% auto auto 50%;width:min(83vw,520px);aspect-ratio:2.35;
+    border:1px solid #f5b26763;border-radius:50%;transform:translate(-50%,-50%) rotate(-12deg);
+    box-shadow:0 0 24px #f2793526,inset 0 0 24px #f2793526;
+    animation:concert-preloader-orbit 1.4s ease-out both;
+  }
+  .concert-preloader-emblem::after{--tilt:12deg;animation-delay:.13s}
+  .concert-preloader-title{
+    font:800 clamp(3.15rem,12vw,9rem)/1.16 "Gemunu Libre","Sinhala Sangam MN",sans-serif;
+    white-space:nowrap;color:#ffd295;
+    background:linear-gradient(105deg,#bb6b38 15%,#ffd69e 42%,#fff4d5 50%,#f4af66 62%,#ffd69e 85%) right/250% 100%;
+    background-clip:text;-webkit-text-fill-color:transparent;
+    filter:drop-shadow(0 3px 18px #f688435e);
+    animation:concert-preloader-shine 1.08s ease-out both;
+  }
+  .concert-preloader-pulse{display:flex;align-items:center;gap:5px;height:24px}
+  .concert-preloader-pulse i{
+    width:3px;height:18px;border-radius:4px;background:#ffc883;box-shadow:0 0 10px #ff904c9c;
+    animation:concert-preloader-pulse .46s ease-in-out 3 alternate both;
+  }
+  .concert-preloader-pulse i:nth-child(2n){animation-delay:-.17s}
+  .concert-preloader-pulse i:nth-child(3){animation-delay:-.31s}
+  @keyframes concert-preloader-exit{0%,66%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}
+  @keyframes concert-preloader-emblem{from{opacity:0;transform:translateY(15px) scale(.95)}to{opacity:1;transform:none}}
+  @keyframes concert-preloader-orbit{
+    from{opacity:0;transform:translate(-50%,-50%) rotate(var(--tilt,-12deg)) scale(.68)}
+    45%{opacity:.72}
+    to{opacity:0;transform:translate(-50%,-50%) rotate(var(--tilt,-12deg)) scale(1.18)}
+  }
+  @keyframes concert-preloader-shine{from{background-position:100% 50%}to{background-position:0 50%}}
+  @keyframes concert-preloader-pulse{from{transform:scaleY(.3)}to{transform:scaleY(1.23)}}
+}
 </style>
 </head>
 <body>
+<div class="concert-preloader" aria-hidden="true">
+  <div class="concert-preloader-emblem">
+    <div class="concert-preloader-pulse"><i></i><i></i><i></i><i></i><i></i></div>
+    <span class="concert-preloader-title" lang="si">නාද රේඛා</span>
+  </div>
+</div>
 <div class="progress" aria-hidden="true"></div>
 <div class="mobile-menu-backdrop" aria-hidden="true"></div>
 <header class="site-nav" id="site-nav">

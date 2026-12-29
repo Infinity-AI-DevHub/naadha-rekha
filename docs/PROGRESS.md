@@ -1,5 +1,7 @@
 # Progress
 
+NR-002 added a CSS-only concert intro with the Sinhala wordmark. Local Chrome verified the intro on desktop and mobile, its automatic exit, and that reduced-motion mode skips it.
+
 NR-004 added an internal MySQL single-pool hold repository with persistent request replay, 15-minute database-timed holds and concurrency-safe expiry release. It passed the local integration tests in [Reliability testing](RELIABILITY_TESTING.md). Commercial Bank merchant onboarding, approved inventory/prices, ownership, payment and public ticketing remain open.
 
 NR-002 and NR-005 externalized eight homepage images with pixel-equivalent, immutable assets. Gzip HTML fell from 3.97 MB to 316 KB. The repeated mixed workload at 50 visits/s for one minute completed without failures or drops. See the [before/after report](testing/load/2026-12-29-homepage-optimization.md) for higher-rate limits and the staging gate.
