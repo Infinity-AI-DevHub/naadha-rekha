@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
-    "prisma": "6.19.3",
+    "prisma": "8.0.1",
     "typescript": "~5.9.3",
     "vitest": "^4.0.0"
   }
