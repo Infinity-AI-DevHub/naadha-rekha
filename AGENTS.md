@@ -7,3 +7,5 @@ Before editing, read Architecture, Requirements, Plan, Tasks, Progress, Developm
 Reference task IDs in implementation and review. Update the affected documentation, task status, progress and development log after meaningful changes. Record real verification outcomes, open risks and blockers. Never describe a launch gate as passed without evidence.
 
 Protect secrets, customer data, payments and availability. Use validated configuration and approved tooling. Keep separate environment data. Do not commit, push, merge, deploy or perform destructive operations without authorization.
+
+Follow [Security](docs/SECURITY.md) for every change. Review and update the threat model before implementing security-sensitive work. Record the controls tested, evidence, residual risks and affected launch gates in the task and review. Resolve security conflicts with the owner before proceeding.

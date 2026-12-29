@@ -17,13 +17,13 @@ const source = z
     return knownSources.includes(normalized) ? normalized : 'other';
   });
 
-export const trackedEvent = z.object({
+export const trackedEvent = z.strictObject({
   source,
   event: z.enum(['visits', 'ticketClicks']),
 });
 
 export const alertSignup = z.discriminatedUnion('channel', [
-  z.object({
+  z.strictObject({
     channel: z.literal('email'),
     contact: z
       .string()
@@ -34,7 +34,7 @@ export const alertSignup = z.discriminatedUnion('channel', [
     source,
     consent: z.literal(true),
   }),
-  z.object({
+  z.strictObject({
     channel: z.literal('whatsapp'),
     contact: z
       .string()

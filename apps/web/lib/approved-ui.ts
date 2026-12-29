@@ -1,10 +1,24 @@
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import concertImages from './concert-images.json';
+
+const imageFiles: Readonly<Record<string, string>> = concertImages;
 
 export async function readApprovedUi() {
-  const html = await readFile(
+  const source = await readFile(
     resolve(process.cwd(), '../../index.html'),
     'utf8',
+  );
+  const html = source.replace(
+    /data:image\/(?:jpeg|webp);base64,([A-Za-z0-9+/=]+)/g,
+    (inlineImage, data: string) => {
+      const digest = createHash('sha256')
+        .update(Buffer.from(data, 'base64'))
+        .digest('hex');
+      const file = imageFiles[digest];
+      return file ? `/concert-images/${file}` : inlineImage;
+    },
   );
   const stylesheet = html.match(/<style>([\s\S]*?)<\/style>/)?.[1];
   const body = html.match(/<body>([\s\S]*?)<\/body>/)?.[1];
@@ -18,13 +32,6 @@ export async function readApprovedUi() {
     .join('\n;\n');
   const markup = body
     .replace(scriptPattern, '')
-    .replace('Countdown to<br>showtime', 'Show date to be announced')
-    .replace(
-      /(<p class="intro" id="count-note">)[^<]+/,
-      '$1The event date is pending confirmation.',
-    )
-    .replace('id="event-clock"', 'id="event-clock" hidden')
-    .replace(/ data-start="[^"]+"/, '')
     .replace(
       'id="start-checkout">Try demo checkout',
       'id="start-checkout" hidden>Continue to checkout',

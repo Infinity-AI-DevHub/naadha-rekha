@@ -8,3 +8,5 @@
 See [Tasks](TASKS.md) for acceptance criteria and [progress](PROGRESS.md) for evidence.
 
 Prepare metadata and crawl controls before launch. Publish the sitemap and add Event structured data after the organizer approves the production origin and event details. See [SEO](SEO.md).
+
+Before work on authentication, booking, payments or ticket admission, review the relevant trust boundaries, risks and test plan. Sequence sandbox payment and concurrency verification before independent assessment and production authorization. See [Security testing](SECURITY_TESTING.md).

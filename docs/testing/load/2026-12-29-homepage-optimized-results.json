@@ -1,0 +1,3488 @@
+{
+  "project": "Naada Rekha",
+  "task": "NR-005",
+  "date": "2026-12-29",
+  "runs": [
+    {
+      "run_id": 1,
+      "profile": "home",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 10,
+      "duration_seconds": 6,
+      "k6_metrics": {
+        "http_reqs": {
+          "count": 61,
+          "rate": 10.127631399376336
+        },
+        "iteration_duration": {
+          "avg": 26.290946032786884,
+          "med": 25.135917,
+          "p(90)": 31.808209,
+          "p(95)": 32.04875,
+          "p(99)": 32.1385582,
+          "max": 32.142208
+        },
+        "http_req_receiving": {
+          "avg": 16.845000000000006,
+          "med": 15.936,
+          "p(90)": 19.716,
+          "p(95)": 20.006,
+          "p(99)": 20.602,
+          "max": 21.22
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 61,
+          "value": 0
+        },
+        "data_sent": {
+          "count": 5673,
+          "rate": 941.8697201419993
+        },
+        "http_req_duration{expected_response:true}": {
+          "p(99)": 31.979,
+          "max": 31.982,
+          "avg": 26.02970491803279,
+          "med": 24.146,
+          "p(90)": 31.602,
+          "p(95)": 31.752
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "http_req_duration": {
+          "p(95)": 31.752,
+          "p(99)": 31.979,
+          "max": 31.982,
+          "avg": 26.02970491803279,
+          "med": 24.146,
+          "p(90)": 31.602
+        },
+        "iterations": {
+          "count": 61,
+          "rate": 10.127631399376336
+        },
+        "vus_max": {
+          "value": 10,
+          "min": 10,
+          "max": 10
+        },
+        "data_received": {
+          "count": 19329253,
+          "rate": 3209172.944414578
+        },
+        "http_req_duration{name:/}": {
+          "avg": 26.02970491803279,
+          "med": 24.146,
+          "p(90)": 31.602,
+          "p(95)": 31.752,
+          "p(99)": 31.979,
+          "max": 31.982,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_sending": {
+          "med": 0.016,
+          "p(90)": 0.042,
+          "p(95)": 0.061,
+          "p(99)": 0.11739999999999996,
+          "max": 0.157,
+          "avg": 0.022770491803278683
+        },
+        "http_req_blocked": {
+          "avg": 0.06255737704918037,
+          "med": 0.004,
+          "p(90)": 0.317,
+          "p(95)": 0.333,
+          "p(99)": 0.5393999999999998,
+          "max": 0.804
+        },
+        "http_req_waiting": {
+          "p(99)": 12.8924,
+          "max": 13.241,
+          "avg": 9.161934426229509,
+          "med": 8.424,
+          "p(90)": 11.927,
+          "p(95)": 12.024
+        },
+        "http_req_connecting": {
+          "avg": 0.04365573770491803,
+          "med": 0,
+          "p(90)": 0.268,
+          "p(95)": 0.28,
+          "p(99)": 0.301,
+          "max": 0.304
+        },
+        "vus": {
+          "value": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "api_responses_observed_in_log_slice": [],
+      "mysql_before": {
+        "signup_rows": 1,
+        "other/signups": 1,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 2,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 1
+      },
+      "mysql_after": {
+        "signup_rows": 1,
+        "other/signups": 1,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 2,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 1
+      }
+    },
+    {
+      "run_id": 2,
+      "profile": "home",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 50,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "http_req_receiving": {
+          "avg": 21.41555866666665,
+          "med": 20.912,
+          "p(90)": 23.7775,
+          "p(95)": 25.0512,
+          "p(99)": 27.76317,
+          "max": 37.939
+        },
+        "http_req_failed": {
+          "fails": 750,
+          "passes": 0,
+          "value": 0
+        },
+        "iterations": {
+          "count": 750,
+          "rate": 49.98795623507776
+        },
+        "http_reqs": {
+          "count": 750,
+          "rate": 49.98795623507776
+        },
+        "http_req_blocked": {
+          "p(90)": 0.010100000000000017,
+          "p(95)": 0.23754999999999996,
+          "p(99)": 0.29901999999999995,
+          "max": 0.604,
+          "avg": 0.022597333333333434,
+          "med": 0.004
+        },
+        "http_req_duration{name:/}": {
+          "p(95)": 32.97885,
+          "p(99)": 36.501729999999995,
+          "max": 49.496,
+          "avg": 28.800942666666693,
+          "med": 28.151,
+          "p(90)": 31.6066,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "vus": {
+          "value": 1,
+          "min": 1,
+          "max": 1
+        },
+        "http_req_connecting": {
+          "p(99)": 0.25353,
+          "max": 0.436,
+          "avg": 0.01512666666666667,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0.19754999999999998
+        },
+        "data_received": {
+          "count": 237654750,
+          "rate": 15839833.656077795
+        },
+        "http_req_duration{expected_response:true}": {
+          "med": 28.151,
+          "p(90)": 31.6066,
+          "p(95)": 32.97885,
+          "p(99)": 36.501729999999995,
+          "max": 49.496,
+          "avg": 28.800942666666693
+        },
+        "http_req_waiting": {
+          "avg": 7.366870666666662,
+          "med": 7.15,
+          "p(90)": 8.335700000000001,
+          "p(95)": 8.730049999999999,
+          "p(99)": 10.364739999999998,
+          "max": 12.592
+        },
+        "data_sent": {
+          "count": 69750,
+          "rate": 4648.879929862232
+        },
+        "vus_max": {
+          "min": 50,
+          "max": 50,
+          "value": 50
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "iteration_duration": {
+          "p(95)": 33.23403545,
+          "p(99)": 36.63877058,
+          "max": 49.694625,
+          "avg": 28.964783392000015,
+          "med": 28.320188,
+          "p(90)": 31.7262875
+        },
+        "http_req_duration": {
+          "avg": 28.800942666666693,
+          "med": 28.151,
+          "p(90)": 31.6066,
+          "p(95)": 32.97885,
+          "p(99)": 36.501729999999995,
+          "max": 49.496
+        },
+        "http_req_sending": {
+          "p(90)": 0.027,
+          "p(95)": 0.037,
+          "p(99)": 0.073,
+          "max": 1.148,
+          "avg": 0.01851333333333327,
+          "med": 0.013
+        }
+      },
+      "api_responses_observed_in_log_slice": [],
+      "mysql_before": {
+        "signup_rows": 1,
+        "other/signups": 1,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 2,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 1
+      },
+      "mysql_after": {
+        "signup_rows": 1,
+        "other/signups": 1,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 2,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 1
+      }
+    },
+    {
+      "run_id": 3,
+      "profile": "home",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 150,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "vus": {
+          "value": 38,
+          "min": 20,
+          "max": 139
+        },
+        "http_req_blocked": {
+          "avg": 0.028839326354119652,
+          "med": 0.003,
+          "p(90)": 0.01,
+          "p(95)": 0.2321999999999999,
+          "p(99)": 0.3713199999999998,
+          "max": 3.209
+        },
+        "http_req_tls_handshaking": {
+          "p(99)": 0,
+          "max": 0,
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0
+        },
+        "http_req_waiting": {
+          "avg": 47.81247746927624,
+          "med": 30.382,
+          "p(90)": 89.06120000000001,
+          "p(95)": 110.59679999999999,
+          "p(99)": 329.97484,
+          "max": 508.594
+        },
+        "http_req_duration": {
+          "avg": 474.3629244424211,
+          "med": 330.659,
+          "p(90)": 898.2874,
+          "p(95)": 1070.7263999999998,
+          "p(99)": 1122.02192,
+          "max": 1347.72
+        },
+        "dropped_iterations": {
+          "count": 53,
+          "rate": 3.5191789609405
+        },
+        "data_received": {
+          "count": 696169981,
+          "rate": 46225410.38440656
+        },
+        "http_req_receiving": {
+          "med": 301.605,
+          "p(90)": 818.866,
+          "p(95)": 880.793,
+          "p(99)": 1041.25,
+          "max": 1053.611,
+          "avg": 426.533393263541
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 2197,
+          "value": 0
+        },
+        "iteration_duration": {
+          "max": 1348.522125,
+          "avg": 474.53743859126087,
+          "med": 330.760291,
+          "p(90)": 898.4922668,
+          "p(95)": 1070.8961834,
+          "p(99)": 1122.13337436
+        },
+        "http_req_duration{expected_response:true}": {
+          "avg": 474.3629244424211,
+          "med": 330.659,
+          "p(90)": 898.2874,
+          "p(95)": 1070.7263999999998,
+          "p(99)": 1122.02192,
+          "max": 1347.72
+        },
+        "iterations": {
+          "count": 2197,
+          "rate": 145.8799278714392
+        },
+        "vus_max": {
+          "min": 100,
+          "max": 145,
+          "value": 145
+        },
+        "http_req_duration{name:/}": {
+          "p(90)": 898.2874,
+          "p(95)": 1070.7263999999998,
+          "p(99)": 1122.02192,
+          "max": 1347.72,
+          "avg": 474.3629244424211,
+          "med": 330.659,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_sending": {
+          "p(99)": 0.07911999999999994,
+          "max": 0.692,
+          "avg": 0.01705370960400559,
+          "med": 0.012,
+          "p(90)": 0.026,
+          "p(95)": 0.036
+        },
+        "http_reqs": {
+          "count": 2197,
+          "rate": 145.8799278714392
+        },
+        "data_sent": {
+          "count": 204321,
+          "rate": 13566.833292043848
+        },
+        "http_req_connecting": {
+          "p(99)": 0.315,
+          "max": 2.515,
+          "avg": 0.020708693673190715,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0.19639999999999982
+        }
+      },
+      "api_responses_observed_in_log_slice": [],
+      "mysql_before": {
+        "signup_rows": 1,
+        "other/signups": 1,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 2,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 1
+      },
+      "mysql_after": {
+        "signup_rows": 1,
+        "other/signups": 1,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 2,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 1
+      }
+    },
+    {
+      "run_id": 4,
+      "profile": "home",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 300,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "http_req_duration{expected_response:true}": {
+          "avg": 1256.5413582766446,
+          "med": 1269.828,
+          "p(90)": 1360.5224,
+          "p(95)": 2248.6121999999978,
+          "p(99)": 4220.353999999999,
+          "max": 4978.244
+        },
+        "http_req_sending": {
+          "max": 0.993,
+          "avg": 0.02137784090909105,
+          "med": 0.014499999999999999,
+          "p(90)": 0.036,
+          "p(95)": 0.053,
+          "p(99)": 0.12110999999999993
+        },
+        "http_reqs": {
+          "count": 2464,
+          "rate": 148.6109400570777
+        },
+        "data_sent": {
+          "count": 227385,
+          "rate": 13714.244563668268
+        },
+        "iterations": {
+          "count": 2464,
+          "rate": 148.6109400570777
+        },
+        "data_received": {
+          "count": 704621791,
+          "rate": 42497770.594647616
+        },
+        "vus_max": {
+          "value": 300,
+          "min": 153,
+          "max": 300
+        },
+        "vus": {
+          "value": 100,
+          "min": 100,
+          "max": 300
+        },
+        "http_req_failed": {
+          "passes": 259,
+          "fails": 2205,
+          "value": 0.10511363636363637
+        },
+        "http_req_duration{name:/}": {
+          "med": 1280.3995,
+          "p(90)": 2996.6558999999997,
+          "p(95)": 4936.170149999999,
+          "p(99)": 4999.99,
+          "max": 5002.371,
+          "avg": 1516.4820564123404,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_waiting": {
+          "p(90)": 2983.7438,
+          "p(95)": 4666.2862,
+          "p(99)": 4999.95122,
+          "max": 5002.349,
+          "avg": 637.7777094155865,
+          "med": 112.1195
+        },
+        "http_req_connecting": {
+          "p(90)": 30.487600000000004,
+          "p(95)": 2014.4075500000001,
+          "p(99)": 3936.4281,
+          "max": 3956.28,
+          "avg": 216.7557873376623,
+          "med": 0
+        },
+        "dropped_iterations": {
+          "count": 2037,
+          "rate": 122.85733964945912
+        },
+        "http_req_blocked": {
+          "avg": 216.76963636363587,
+          "med": 0.005,
+          "p(90)": 30.532700000000006,
+          "p(95)": 2014.4323,
+          "p(99)": 3936.47984,
+          "max": 3956.309
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "http_req_receiving": {
+          "avg": 878.6829691558457,
+          "med": 1124.596,
+          "p(90)": 1224.4687999999999,
+          "p(95)": 1234.9092500000002,
+          "p(99)": 1258.90773,
+          "max": 1275.614
+        },
+        "iteration_duration": {
+          "p(90)": 5000.148083,
+          "p(95)": 5000.29989185,
+          "p(99)": 5000.833965,
+          "max": 5004.98125,
+          "avg": 1771.9349837142863,
+          "med": 1292.6174165
+        },
+        "http_req_duration": {
+          "avg": 1516.4820564123404,
+          "med": 1280.3995,
+          "p(90)": 2996.6558999999997,
+          "p(95)": 4936.170149999999,
+          "p(99)": 4999.99,
+          "max": 5002.371
+        }
+      },
+      "api_responses_observed_in_log_slice": [],
+      "mysql_before": {
+        "signup_rows": 1,
+        "other/signups": 1,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 2,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 1
+      },
+      "mysql_after": {
+        "signup_rows": 1,
+        "other/signups": 1,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 2,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 1
+      }
+    },
+    {
+      "run_id": 5,
+      "profile": "events",
+      "origin": "http://127.0.0.1:4400",
+      "encoding": "gzip",
+      "target_iterations_per_second": 150,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 2251,
+          "value": 0
+        },
+        "vus": {
+          "value": 1,
+          "min": 0,
+          "max": 1
+        },
+        "iterations": {
+          "count": 2251,
+          "rate": 150.03692934727002
+        },
+        "http_req_connecting": {
+          "avg": 0.009829409151488229,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0.236,
+          "max": 0.631
+        },
+        "vus_max": {
+          "value": 100,
+          "min": 100,
+          "max": 100
+        },
+        "http_reqs": {
+          "count": 2251,
+          "rate": 150.03692934727002
+        },
+        "data_sent": {
+          "count": 470173,
+          "rate": 31338.655345177252
+        },
+        "http_req_duration{name:/api/events}": {
+          "avg": 1.8286583740559752,
+          "med": 1.409,
+          "p(90)": 2.015,
+          "p(95)": 2.5414999999999983,
+          "p(99)": 7.865999999999992,
+          "max": 79.796,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_tls_handshaking": {
+          "max": 0,
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0
+        },
+        "http_req_blocked": {
+          "avg": 0.015608618391825781,
+          "med": 0.003,
+          "p(90)": 0.008,
+          "p(95)": 0.024,
+          "p(99)": 0.27949999999999997,
+          "max": 0.671
+        },
+        "http_req_waiting": {
+          "p(95)": 2.4629999999999987,
+          "p(99)": 7.789999999999994,
+          "max": 79.764,
+          "avg": 1.777693025322079,
+          "med": 1.359,
+          "p(90)": 1.957
+        },
+        "data_received": {
+          "count": 1967374,
+          "rate": 131132.27624951402
+        },
+        "http_req_duration": {
+          "avg": 1.8286583740559752,
+          "med": 1.409,
+          "p(90)": 2.015,
+          "p(95)": 2.5414999999999983,
+          "p(99)": 7.865999999999992,
+          "max": 79.796
+        },
+        "iteration_duration": {
+          "max": 79.930292,
+          "avg": 1.9684820892936432,
+          "med": 1.540375,
+          "p(90)": 2.228834,
+          "p(95)": 2.8838334999999997,
+          "p(99)": 8.065208499999992
+        },
+        "http_req_duration{expected_response:true}": {
+          "max": 79.796,
+          "avg": 1.8286583740559752,
+          "med": 1.409,
+          "p(90)": 2.015,
+          "p(95)": 2.5414999999999983,
+          "p(99)": 7.865999999999992
+        },
+        "http_req_receiving": {
+          "avg": 0.032447356730342214,
+          "med": 0.028,
+          "p(90)": 0.047,
+          "p(95)": 0.06,
+          "p(99)": 0.11399999999999996,
+          "max": 0.529
+        },
+        "http_req_sending": {
+          "med": 0.015,
+          "p(90)": 0.029,
+          "p(95)": 0.037,
+          "p(99)": 0.07149999999999998,
+          "max": 0.302,
+          "avg": 0.018517992003554074
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/events",
+          "status": 200,
+          "count": 2251
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 1,
+        "other/signups": 1,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 2,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 1
+      },
+      "mysql_after": {
+        "signup_rows": 1,
+        "direct/ticketClicks": 188,
+        "direct/visits": 188,
+        "facebook/ticketClicks": 187,
+        "facebook/visits": 188,
+        "instagram/ticketClicks": 187,
+        "instagram/visits": 188,
+        "other/signups": 1,
+        "other/ticketClicks": 187,
+        "other/visits": 188,
+        "poster/ticketClicks": 187,
+        "poster/visits": 188,
+        "whatsapp/ticketClicks": 187,
+        "whatsapp/visits": 188,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 4491
+      }
+    },
+    {
+      "run_id": 6,
+      "profile": "events",
+      "origin": "http://127.0.0.1:4400",
+      "encoding": "gzip",
+      "target_iterations_per_second": 600,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "http_req_connecting": {
+          "max": 0.327,
+          "avg": 0.0015351627596933677,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0.101
+        },
+        "http_req_receiving": {
+          "max": 0.285,
+          "avg": 0.018821464281746494,
+          "med": 0.018,
+          "p(90)": 0.025,
+          "p(95)": 0.028,
+          "p(99)": 0.044
+        },
+        "data_sent": {
+          "count": 1885841,
+          "rate": 125710.76566844169
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 9001,
+          "value": 0
+        },
+        "iteration_duration": {
+          "avg": 0.8536651997555835,
+          "med": 0.822833,
+          "p(90)": 1.020666,
+          "p(95)": 1.10025,
+          "p(99)": 1.666209,
+          "max": 9.116125
+        },
+        "vus_max": {
+          "value": 100,
+          "min": 100,
+          "max": 100
+        },
+        "http_req_duration{expected_response:true}": {
+          "avg": 0.7856671480946564,
+          "med": 0.756,
+          "p(90)": 0.943,
+          "p(95)": 1.016,
+          "p(99)": 1.542,
+          "max": 9.053
+        },
+        "http_reqs": {
+          "rate": 600.0095457579105,
+          "count": 9001
+        },
+        "http_req_blocked": {
+          "avg": 0.004072436395955896,
+          "med": 0.002,
+          "p(90)": 0.003,
+          "p(95)": 0.005,
+          "p(99)": 0.118,
+          "max": 0.371
+        },
+        "http_req_sending": {
+          "p(95)": 0.017,
+          "p(99)": 0.032,
+          "max": 0.306,
+          "avg": 0.009940784357293874,
+          "med": 0.009,
+          "p(90)": 0.014
+        },
+        "data_received": {
+          "rate": 524408.3429924138,
+          "count": 7866874
+        },
+        "vus": {
+          "value": 1,
+          "min": 0,
+          "max": 1
+        },
+        "http_req_waiting": {
+          "avg": 0.7569048994556172,
+          "med": 0.728,
+          "p(90)": 0.908,
+          "p(95)": 0.979,
+          "p(99)": 1.496,
+          "max": 8.714
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "http_req_duration{name:/api/events}": {
+          "p(90)": 0.943,
+          "p(95)": 1.016,
+          "p(99)": 1.542,
+          "max": 9.053,
+          "avg": 0.7856671480946564,
+          "med": 0.756,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "iterations": {
+          "rate": 600.0095457579105,
+          "count": 9001
+        },
+        "http_req_duration": {
+          "p(99)": 1.542,
+          "max": 9.053,
+          "avg": 0.7856671480946564,
+          "med": 0.756,
+          "p(90)": 0.943,
+          "p(95)": 1.016
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/events",
+          "status": 200,
+          "count": 9001
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 1,
+        "direct/ticketClicks": 188,
+        "direct/visits": 188,
+        "facebook/ticketClicks": 187,
+        "facebook/visits": 188,
+        "instagram/ticketClicks": 187,
+        "instagram/visits": 188,
+        "other/signups": 1,
+        "other/ticketClicks": 187,
+        "other/visits": 188,
+        "poster/ticketClicks": 187,
+        "poster/visits": 188,
+        "whatsapp/ticketClicks": 187,
+        "whatsapp/visits": 188,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 4491
+      },
+      "mysql_after": {
+        "signup_rows": 1,
+        "direct/ticketClicks": 938,
+        "direct/visits": 939,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 938,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 938,
+        "other/signups": 1,
+        "other/ticketClicks": 937,
+        "other/visits": 938,
+        "poster/ticketClicks": 937,
+        "poster/visits": 938,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 938,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 22493
+      }
+    },
+    {
+      "run_id": 7,
+      "profile": "hot",
+      "origin": "http://127.0.0.1:4400",
+      "encoding": "gzip",
+      "target_iterations_per_second": 600,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "http_req_waiting": {
+          "p(90)": 0.885,
+          "p(95)": 0.969,
+          "p(99)": 1.509,
+          "max": 5.118,
+          "avg": 0.7299812243084106,
+          "med": 0.702
+        },
+        "http_req_tls_handshaking": {
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0,
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0
+        },
+        "http_req_sending": {
+          "med": 0.009,
+          "p(90)": 0.014,
+          "p(95)": 0.018,
+          "p(99)": 0.034,
+          "max": 0.291,
+          "avg": 0.010084323964004322
+        },
+        "http_req_failed": {
+          "fails": 9001,
+          "passes": 0,
+          "value": 0
+        },
+        "data_sent": {
+          "count": 1876844,
+          "rate": 125113.44139357962
+        },
+        "http_req_duration{name:/api/events}": {
+          "p(90)": 0.922,
+          "p(95)": 1.005,
+          "p(99)": 1.592,
+          "max": 5.186,
+          "avg": 0.7593184090656607,
+          "med": 0.731,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_receiving": {
+          "p(90)": 0.026,
+          "p(95)": 0.03,
+          "p(99)": 0.048,
+          "max": 0.338,
+          "avg": 0.019252860793245122,
+          "med": 0.018
+        },
+        "http_req_duration{expected_response:true}": {
+          "avg": 0.7593184090656607,
+          "med": 0.731,
+          "p(90)": 0.922,
+          "p(95)": 1.005,
+          "p(99)": 1.592,
+          "max": 5.186
+        },
+        "iterations": {
+          "count": 9001,
+          "rate": 600.0211450624613
+        },
+        "http_req_connecting": {
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0.091,
+          "max": 0.201,
+          "avg": 0.0014139540051105435,
+          "med": 0
+        },
+        "data_received": {
+          "count": 7866874,
+          "rate": 524418.4807845912
+        },
+        "http_req_blocked": {
+          "med": 0.002,
+          "p(90)": 0.003,
+          "p(95)": 0.005,
+          "p(99)": 0.105,
+          "max": 0.223,
+          "avg": 0.003918231307632368
+        },
+        "iteration_duration": {
+          "avg": 0.8268794843906261,
+          "med": 0.796042,
+          "p(90)": 0.999917,
+          "p(95)": 1.089,
+          "p(99)": 1.743959,
+          "max": 5.427708
+        },
+        "vus": {
+          "value": 0,
+          "min": 0,
+          "max": 0
+        },
+        "vus_max": {
+          "value": 100,
+          "min": 100,
+          "max": 100
+        },
+        "http_req_duration": {
+          "p(99)": 1.592,
+          "max": 5.186,
+          "avg": 0.7593184090656607,
+          "med": 0.731,
+          "p(90)": 0.922,
+          "p(95)": 1.005
+        },
+        "http_reqs": {
+          "count": 9001,
+          "rate": 600.0211450624613
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/events",
+          "status": 200,
+          "count": 9001
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 1,
+        "direct/ticketClicks": 938,
+        "direct/visits": 939,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 938,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 938,
+        "other/signups": 1,
+        "other/ticketClicks": 937,
+        "other/visits": 938,
+        "poster/ticketClicks": 937,
+        "poster/visits": 938,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 938,
+        "Innodb_row_lock_time": 0,
+        "Innodb_row_lock_time_max": 0,
+        "Innodb_row_lock_waits": 0,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 22493
+      },
+      "mysql_after": {
+        "signup_rows": 1,
+        "direct/ticketClicks": 938,
+        "direct/visits": 939,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 938,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 9939,
+        "other/signups": 1,
+        "other/ticketClicks": 937,
+        "other/visits": 938,
+        "poster/ticketClicks": 937,
+        "poster/visits": 938,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 938,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 40495
+      }
+    },
+    {
+      "run_id": 8,
+      "profile": "signup",
+      "origin": "http://127.0.0.1:4400",
+      "encoding": "gzip",
+      "target_iterations_per_second": 150,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "vus": {
+          "value": 0,
+          "min": 0,
+          "max": 0
+        },
+        "data_sent": {
+          "count": 581852,
+          "rate": 38784.78878943815
+        },
+        "iterations": {
+          "count": 2251,
+          "rate": 150.0459903291993
+        },
+        "http_req_receiving": {
+          "p(90)": 0.041,
+          "p(95)": 0.047,
+          "p(99)": 0.063,
+          "max": 4.221,
+          "avg": 0.03220613060861855,
+          "med": 0.028
+        },
+        "data_received": {
+          "count": 1967374,
+          "rate": 131140.19554772018
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 2251,
+          "value": 0
+        },
+        "http_req_duration": {
+          "max": 74.15,
+          "avg": 2.332071079520212,
+          "med": 1.957,
+          "p(90)": 2.448,
+          "p(95)": 2.6094999999999997,
+          "p(99)": 6.040999999999987
+        },
+        "vus_max": {
+          "max": 100,
+          "value": 100,
+          "min": 100
+        },
+        "http_req_waiting": {
+          "max": 73.965,
+          "avg": 2.2831168369613555,
+          "med": 1.909,
+          "p(90)": 2.395,
+          "p(95)": 2.552,
+          "p(99)": 5.8589999999999804
+        },
+        "http_req_duration{name:/api/alerts}": {
+          "p(99)": 6.040999999999987,
+          "max": 74.15,
+          "avg": 2.332071079520212,
+          "med": 1.957,
+          "p(90)": 2.448,
+          "p(95)": 2.6094999999999997,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_blocked": {
+          "avg": 0.029390937361173118,
+          "med": 0.003,
+          "p(90)": 0.006,
+          "p(95)": 0.0149999999999998,
+          "p(99)": 0.37149999999999994,
+          "max": 8.196
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "iteration_duration": {
+          "max": 74.94775,
+          "avg": 2.4804237232341184,
+          "med": 2.087333,
+          "p(90)": 2.596292,
+          "p(95)": 2.7650414999999997,
+          "p(99)": 6.707041499999999
+        },
+        "http_reqs": {
+          "count": 2251,
+          "rate": 150.0459903291993
+        },
+        "http_req_sending": {
+          "p(99)": 0.04849999999999998,
+          "max": 0.129,
+          "avg": 0.016748111950244362,
+          "med": 0.015,
+          "p(90)": 0.024,
+          "p(95)": 0.0294999999999999
+        },
+        "http_req_duration{expected_response:true}": {
+          "med": 1.957,
+          "p(90)": 2.448,
+          "p(95)": 2.6094999999999997,
+          "p(99)": 6.040999999999987,
+          "max": 74.15,
+          "avg": 2.332071079520212
+        },
+        "http_req_connecting": {
+          "avg": 0.02253709462461128,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0.3139999999999998,
+          "max": 8.166
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/alerts",
+          "status": 200,
+          "count": 2251
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 1,
+        "direct/ticketClicks": 938,
+        "direct/visits": 939,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 938,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 9939,
+        "other/signups": 1,
+        "other/ticketClicks": 937,
+        "other/visits": 938,
+        "poster/ticketClicks": 937,
+        "poster/visits": 938,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 938,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 10,
+        "campaigncount/writes": 40495
+      },
+      "mysql_after": {
+        "signup_rows": 2028,
+        "direct/signups": 301,
+        "direct/ticketClicks": 938,
+        "direct/visits": 939,
+        "facebook/signups": 300,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 938,
+        "instagram/signups": 375,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 9939,
+        "other/signups": 376,
+        "other/ticketClicks": 937,
+        "other/visits": 938,
+        "poster/signups": 301,
+        "poster/ticketClicks": 937,
+        "poster/visits": 938,
+        "whatsapp/signups": 375,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 938,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 2261,
+        "campaigncount/writes": 44544
+      }
+    },
+    {
+      "run_id": 9,
+      "profile": "signup",
+      "origin": "http://127.0.0.1:4400",
+      "encoding": "gzip",
+      "target_iterations_per_second": 450,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 6751,
+          "value": 0
+        },
+        "data_received": {
+          "count": 5900374,
+          "rate": 393321.2682460337
+        },
+        "iterations": {
+          "count": 6751,
+          "rate": 450.0243343776129
+        },
+        "http_req_blocked": {
+          "max": 0.271,
+          "avg": 0.004179825211079632,
+          "med": 0.002,
+          "p(90)": 0.003,
+          "p(95)": 0.005,
+          "p(99)": 0.125
+        },
+        "http_req_sending": {
+          "p(90)": 0.013,
+          "p(95)": 0.015,
+          "p(99)": 0.02749999999999994,
+          "max": 0.244,
+          "avg": 0.009247963264701743,
+          "med": 0.008
+        },
+        "http_req_connecting": {
+          "avg": 0.0018256554584505998,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0.10849999999999994,
+          "max": 0.199
+        },
+        "data_sent": {
+          "count": 1750233,
+          "rate": 116671.22512675641
+        },
+        "vus_max": {
+          "min": 100,
+          "max": 100,
+          "value": 100
+        },
+        "http_reqs": {
+          "count": 6751,
+          "rate": 450.0243343776129
+        },
+        "http_req_receiving": {
+          "med": 0.018,
+          "p(90)": 0.025,
+          "p(95)": 0.028,
+          "p(99)": 0.042,
+          "max": 0.316,
+          "avg": 0.018724485261443186
+        },
+        "http_req_duration{name:/api/alerts}": {
+          "avg": 1.20328840171827,
+          "med": 1.182,
+          "p(90)": 1.474,
+          "p(95)": 1.5744999999999998,
+          "p(99)": 2.3224999999999985,
+          "max": 6.598,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_waiting": {
+          "med": 1.155,
+          "p(90)": 1.44,
+          "p(95)": 1.541,
+          "p(99)": 2.2874999999999974,
+          "max": 6.544,
+          "avg": 1.1753159531921182
+        },
+        "http_req_duration{expected_response:true}": {
+          "avg": 1.20328840171827,
+          "med": 1.182,
+          "p(90)": 1.474,
+          "p(95)": 1.5744999999999998,
+          "p(99)": 2.3224999999999985,
+          "max": 6.598
+        },
+        "iteration_duration": {
+          "avg": 1.2705915760628061,
+          "med": 1.249583,
+          "p(90)": 1.549208,
+          "p(95)": 1.6586669999999997,
+          "p(99)": 2.456708,
+          "max": 6.700667
+        },
+        "vus": {
+          "value": 1,
+          "min": 1,
+          "max": 2
+        },
+        "http_req_duration": {
+          "max": 6.598,
+          "avg": 1.20328840171827,
+          "med": 1.182,
+          "p(90)": 1.474,
+          "p(95)": 1.5744999999999998,
+          "p(99)": 2.3224999999999985
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/alerts",
+          "status": 200,
+          "count": 6751
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 2028,
+        "direct/signups": 301,
+        "direct/ticketClicks": 938,
+        "direct/visits": 939,
+        "facebook/signups": 300,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 938,
+        "instagram/signups": 375,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 9939,
+        "other/signups": 376,
+        "other/ticketClicks": 937,
+        "other/visits": 938,
+        "poster/signups": 301,
+        "poster/ticketClicks": 937,
+        "poster/visits": 938,
+        "whatsapp/signups": 375,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 938,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 2261,
+        "campaigncount/writes": 44544
+      },
+      "mysql_after": {
+        "signup_rows": 8103,
+        "direct/signups": 1201,
+        "direct/ticketClicks": 938,
+        "direct/visits": 939,
+        "facebook/signups": 1200,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 938,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 9939,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 938,
+        "poster/signups": 1201,
+        "poster/ticketClicks": 937,
+        "poster/visits": 938,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 938,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9012,
+        "campaigncount/writes": 56694
+      }
+    },
+    {
+      "run_id": 10,
+      "profile": "mixed",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 50,
+      "duration_seconds": 20,
+      "k6_metrics": {
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 2050,
+          "value": 0
+        },
+        "vus": {
+          "value": 1,
+          "min": 1,
+          "max": 1
+        },
+        "http_req_blocked": {
+          "max": 0.276,
+          "avg": 0.0074156097560977565,
+          "med": 0.002,
+          "p(90)": 0.003,
+          "p(95)": 0.005,
+          "p(99)": 0.22052999999999995
+        },
+        "http_req_waiting": {
+          "p(95)": 7.317299999999998,
+          "p(99)": 7.938769999999999,
+          "max": 39.529,
+          "avg": 4.202125365853662,
+          "med": 5.634,
+          "p(90)": 6.757
+        },
+        "http_req_receiving": {
+          "avg": 9.819088292682922,
+          "med": 0.0625,
+          "p(90)": 19.7531,
+          "p(95)": 20.4821,
+          "p(99)": 23.10917,
+          "max": 131.518
+        },
+        "http_req_connecting": {
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0.188,
+          "max": 0.245,
+          "avg": 0.004587317073170731,
+          "med": 0
+        },
+        "iteration_duration": {
+          "max": 173.487083,
+          "avg": 28.919636023999974,
+          "med": 27.761937500000002,
+          "p(90)": 29.875924700000002,
+          "p(95)": 30.648756899999995,
+          "p(99)": 46.168148659999986
+        },
+        "http_req_duration{expected_response:true}": {
+          "avg": 14.031790731707334,
+          "med": 5.663,
+          "p(90)": 26.5717,
+          "p(95)": 27.22075,
+          "p(99)": 30.43080999999999,
+          "max": 171.058
+        },
+        "iterations": {
+          "rate": 49.993043468001424,
+          "count": 1000
+        },
+        "http_req_duration{name:/api/events}": {
+          "p(90)": 1.973,
+          "p(95)": 2.455999999999999,
+          "p(99)": 6.91371,
+          "max": 37.189,
+          "avg": 1.765562000000003,
+          "med": 1.5314999999999999,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_duration{name:/}": {
+          "avg": 26.90830500000001,
+          "med": 26.0435,
+          "p(90)": 27.2424,
+          "p(95)": 28.2975,
+          "p(99)": 39.21523999999996,
+          "max": 171.058,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_sending": {
+          "med": 0.01,
+          "p(90)": 0.014,
+          "p(95)": 0.017,
+          "p(99)": 0.028,
+          "max": 0.311,
+          "avg": 0.010577073170731683
+        },
+        "vus_max": {
+          "value": 50,
+          "min": 50,
+          "max": 50
+        },
+        "data_received": {
+          "count": 317814850,
+          "rate": 15888531.610826353
+        },
+        "http_reqs": {
+          "count": 2050,
+          "rate": 102.48573910940293
+        },
+        "data_sent": {
+          "rate": 15580.381989846112,
+          "count": 311651
+        },
+        "http_req_duration": {
+          "avg": 14.031790731707334,
+          "med": 5.663,
+          "p(90)": 26.5717,
+          "p(95)": 27.22075,
+          "p(99)": 30.43080999999999,
+          "max": 171.058
+        },
+        "http_req_tls_handshaking": {
+          "max": 0,
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0
+        },
+        "http_req_duration{name:/api/alerts}": {
+          "p(99)": 3.6553799999999996,
+          "max": 3.87,
+          "avg": 1.8260800000000004,
+          "med": 1.7625,
+          "p(90)": 2.0411,
+          "p(95)": 2.586149999999998,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/alerts",
+          "status": 200,
+          "count": 50
+        },
+        {
+          "route": "/api/events",
+          "status": 200,
+          "count": 1000
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 8103,
+        "direct/signups": 1201,
+        "direct/ticketClicks": 938,
+        "direct/visits": 939,
+        "facebook/signups": 1200,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 938,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 9939,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 938,
+        "poster/signups": 1201,
+        "poster/ticketClicks": 937,
+        "poster/visits": 938,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 938,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9012,
+        "campaigncount/writes": 56694
+      },
+      "mysql_after": {
+        "signup_rows": 8148,
+        "direct/signups": 1216,
+        "direct/ticketClicks": 938,
+        "direct/visits": 1106,
+        "facebook/signups": 1215,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 1105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 10106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 1104,
+        "poster/signups": 1216,
+        "poster/ticketClicks": 937,
+        "poster/visits": 1104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 1105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9062,
+        "campaigncount/writes": 58784
+      }
+    },
+    {
+      "run_id": 11,
+      "profile": "mixed",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 150,
+      "duration_seconds": 20,
+      "k6_metrics": {
+        "http_reqs": {
+          "count": 6153,
+          "rate": 307.03801183481085
+        },
+        "http_req_sending": {
+          "p(95)": 0.023,
+          "p(99)": 0.046,
+          "max": 1.288,
+          "avg": 0.010041930765480388,
+          "med": 0.007,
+          "p(90)": 0.019
+        },
+        "http_req_waiting": {
+          "p(90)": 15.7512,
+          "p(95)": 17.7016,
+          "p(99)": 24.221639999999997,
+          "max": 33.616,
+          "avg": 10.494843816024726,
+          "med": 11.382
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 6153,
+          "value": 0
+        },
+        "data_sent": {
+          "count": 936166,
+          "rate": 46715.187288696165
+        },
+        "iterations": {
+          "count": 3001,
+          "rate": 149.7515152797444
+        },
+        "vus": {
+          "value": 19,
+          "min": 19,
+          "max": 25
+        },
+        "http_req_duration": {
+          "p(95)": 144.11479999999997,
+          "p(99)": 172.25195999999994,
+          "max": 224.614,
+          "avg": 69.56332780757371,
+          "med": 20.689,
+          "p(90)": 139.063
+        },
+        "vus_max": {
+          "value": 100,
+          "min": 100,
+          "max": 100
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "http_req_duration{name:/}": {
+          "p(99)": 196.102,
+          "max": 224.614,
+          "avg": 132.31484171942668,
+          "med": 131.344,
+          "p(90)": 144.977,
+          "p(95)": 150.134,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_connecting": {
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0.173,
+          "max": 2.111,
+          "avg": 0.003946692670242158
+        },
+        "iteration_duration": {
+          "p(99)": 213.13425,
+          "max": 256.726167,
+          "avg": 142.79602668210606,
+          "med": 139.843333,
+          "p(90)": 158.086834,
+          "p(95)": 165.102334
+        },
+        "http_req_receiving": {
+          "p(99)": 152.67195999999998,
+          "max": 205.186,
+          "avg": 59.058442060783506,
+          "med": 0.082,
+          "p(90)": 126.08659999999999,
+          "p(95)": 130.4082
+        },
+        "http_req_duration{name:/api/events}": {
+          "avg": 9.776063978673792,
+          "med": 8.813,
+          "p(90)": 14.227,
+          "p(95)": 16.59,
+          "p(99)": 24.083,
+          "max": 33.658,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_duration{name:/api/alerts}": {
+          "p(95)": 18.446499999999997,
+          "p(99)": 22.9275,
+          "max": 23.724,
+          "avg": 10.651311258278149,
+          "med": 11.529,
+          "p(90)": 16.479,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_duration{expected_response:true}": {
+          "med": 20.689,
+          "p(90)": 139.063,
+          "p(95)": 144.11479999999997,
+          "p(99)": 172.25195999999994,
+          "max": 224.614,
+          "avg": 69.56332780757371
+        },
+        "http_req_blocked": {
+          "avg": 0.00708174874045181,
+          "med": 0.002,
+          "p(90)": 0.005,
+          "p(95)": 0.007,
+          "p(99)": 0.19847999999999996,
+          "max": 2.15
+        },
+        "data_received": {
+          "count": 953763217,
+          "rate": 47593297.888648346
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/alerts",
+          "status": 200,
+          "count": 151
+        },
+        {
+          "route": "/api/events",
+          "status": 200,
+          "count": 3001
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 8148,
+        "direct/signups": 1216,
+        "direct/ticketClicks": 938,
+        "direct/visits": 1106,
+        "facebook/signups": 1215,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 1105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 10106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 1104,
+        "poster/signups": 1216,
+        "poster/ticketClicks": 937,
+        "poster/visits": 1104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 1105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9062,
+        "campaigncount/writes": 58784
+      },
+      "mysql_after": {
+        "signup_rows": 8283,
+        "direct/signups": 1261,
+        "direct/ticketClicks": 938,
+        "direct/visits": 1607,
+        "facebook/signups": 1260,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 1605,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 10606,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 1604,
+        "poster/signups": 1261,
+        "poster/ticketClicks": 937,
+        "poster/visits": 1604,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 1605,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9213,
+        "campaigncount/writes": 65056
+      }
+    },
+    {
+      "run_id": 12,
+      "profile": "mixed",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 50,
+      "duration_seconds": 60,
+      "k6_metrics": {
+        "http_req_duration": {
+          "avg": 13.814695758166701,
+          "med": 2.863,
+          "p(90)": 26.3518,
+          "p(95)": 27.064,
+          "p(99)": 29.055359999999997,
+          "max": 189.479
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 6153,
+          "value": 0
+        },
+        "data_sent": {
+          "rate": 15596.65693625617,
+          "count": 936166
+        },
+        "http_req_duration{expected_response:true}": {
+          "p(99)": 29.055359999999997,
+          "max": 189.479,
+          "avg": 13.814695758166701,
+          "med": 2.863,
+          "p(90)": 26.3518,
+          "p(95)": 27.064
+        },
+        "http_req_blocked": {
+          "p(95)": 0.004,
+          "p(99)": 0.01595999999999989,
+          "max": 0.567,
+          "avg": 0.004007963594994249,
+          "med": 0.002,
+          "p(90)": 0.003
+        },
+        "iteration_duration": {
+          "avg": 28.462035622792328,
+          "med": 27.691584,
+          "p(90)": 29.510625,
+          "p(95)": 30.194875,
+          "p(99)": 32.831833,
+          "max": 191.8305
+        },
+        "http_req_duration{name:/api/events}": {
+          "max": 39.211,
+          "avg": 1.5993702099300282,
+          "med": 1.478,
+          "p(90)": 1.819,
+          "p(95)": 2.219,
+          "p(99)": 3.951,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_connecting": {
+          "max": 0.534,
+          "avg": 0.0016912075410368923,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0
+        },
+        "http_req_duration{name:/}": {
+          "p(99)": 30.136,
+          "max": 189.479,
+          "avg": 26.633402865711357,
+          "med": 26.053,
+          "p(90)": 27.086,
+          "p(95)": 28.06,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "iterations": {
+          "count": 3001,
+          "rate": 49.99708114341342
+        },
+        "vus_max": {
+          "value": 50,
+          "min": 50,
+          "max": 50
+        },
+        "http_req_duration{name:/api/alerts}": {
+          "avg": 1.8229867549668874,
+          "med": 1.707,
+          "p(90)": 2.05,
+          "p(95)": 2.5864999999999996,
+          "p(99)": 4.438499999999998,
+          "max": 7.874,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_receiving": {
+          "max": 168.623,
+          "avg": 9.7191621973021,
+          "med": 0.054,
+          "p(90)": 19.701800000000002,
+          "p(95)": 20.126,
+          "p(99)": 22.053519999999995
+        },
+        "vus": {
+          "value": 1,
+          "min": 1,
+          "max": 1
+        },
+        "http_reqs": {
+          "count": 6153,
+          "rate": 102.50984347731514
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "http_req_waiting": {
+          "med": 2.788,
+          "p(90)": 6.722,
+          "p(95)": 6.892399999999999,
+          "p(99)": 7.717,
+          "max": 42.415,
+          "avg": 4.085544774906536
+        },
+        "data_received": {
+          "rate": 15889829.04097035,
+          "count": 953763217
+        },
+        "http_req_sending": {
+          "max": 0.098,
+          "avg": 0.009988785958069455,
+          "med": 0.009,
+          "p(90)": 0.014,
+          "p(95)": 0.017,
+          "p(99)": 0.026
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/alerts",
+          "status": 200,
+          "count": 151
+        },
+        {
+          "route": "/api/events",
+          "status": 200,
+          "count": 3001
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 8283,
+        "direct/signups": 1261,
+        "direct/ticketClicks": 938,
+        "direct/visits": 1607,
+        "facebook/signups": 1260,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 1605,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 10606,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 1604,
+        "poster/signups": 1261,
+        "poster/ticketClicks": 937,
+        "poster/visits": 1604,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 1605,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9213,
+        "campaigncount/writes": 65056
+      },
+      "mysql_after": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 11106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 71328
+      }
+    },
+    {
+      "run_id": 13,
+      "profile": "health",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 100,
+      "duration_seconds": 8,
+      "k6_metrics": {
+        "http_req_duration{expected_response:true}": {
+          "med": 1.653,
+          "p(90)": 2.649,
+          "p(95)": 3.352,
+          "p(99)": 5.237,
+          "max": 11.026,
+          "avg": 1.825036204744073
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "http_req_receiving": {
+          "med": 0.038,
+          "p(90)": 0.06,
+          "p(95)": 0.069,
+          "p(99)": 0.096,
+          "max": 1.807,
+          "avg": 0.04379775280898874
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 801,
+          "value": 0
+        },
+        "data_received": {
+          "rate": 89775.95651152042,
+          "count": 718497
+        },
+        "vus_max": {
+          "value": 100,
+          "min": 100,
+          "max": 100
+        },
+        "http_req_duration{name:/api/health}": {
+          "p(95)": 3.352,
+          "p(99)": 5.237,
+          "max": 11.026,
+          "avg": 1.825036204744073,
+          "med": 1.653,
+          "p(90)": 2.649,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "data_sent": {
+          "count": 82503,
+          "rate": 10308.721873675142
+        },
+        "http_req_connecting": {
+          "p(95)": 0.402,
+          "p(99)": 0.488,
+          "max": 0.606,
+          "avg": 0.04596878901373285,
+          "med": 0,
+          "p(90)": 0.266
+        },
+        "http_req_waiting": {
+          "p(99)": 5.143,
+          "max": 10.948,
+          "avg": 1.7575568039950067,
+          "med": 1.592,
+          "p(90)": 2.553,
+          "p(95)": 3.236
+        },
+        "iteration_duration": {
+          "med": 1.853375,
+          "p(90)": 3.043584,
+          "p(95)": 3.662416,
+          "p(99)": 5.495833,
+          "max": 11.14175,
+          "avg": 2.051952016229714
+        },
+        "iterations": {
+          "count": 801,
+          "rate": 100.08467838519556
+        },
+        "http_req_duration": {
+          "p(95)": 3.352,
+          "p(99)": 5.237,
+          "max": 11.026,
+          "avg": 1.825036204744073,
+          "med": 1.653,
+          "p(90)": 2.649
+        },
+        "http_reqs": {
+          "count": 801,
+          "rate": 100.08467838519556
+        },
+        "http_req_sending": {
+          "avg": 0.023681647940074938,
+          "med": 0.019,
+          "p(90)": 0.043,
+          "p(95)": 0.054,
+          "p(99)": 0.075,
+          "max": 0.18
+        },
+        "http_req_blocked": {
+          "p(90)": 0.3,
+          "p(95)": 0.449,
+          "p(99)": 0.559,
+          "max": 0.702,
+          "avg": 0.05777028714107365,
+          "med": 0.005
+        },
+        "vus": {
+          "max": 1,
+          "value": 0,
+          "min": 0
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/health",
+          "status": 200,
+          "count": 801
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 11106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 71328
+      },
+      "mysql_after": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 11106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 71328
+      }
+    },
+    {
+      "run_id": 14,
+      "profile": "home",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "identity",
+      "target_iterations_per_second": 50,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "data_received": {
+          "count": 626873218,
+          "rate": 41768658.641731
+        },
+        "http_reqs": {
+          "count": 751,
+          "rate": 50.03924516031881
+        },
+        "iteration_duration": {
+          "p(99)": 11.7191045,
+          "max": 13.160167,
+          "avg": 7.547443924101188,
+          "med": 7.471208,
+          "p(90)": 8.302875,
+          "p(95)": 8.6107705
+        },
+        "http_req_duration{name:/}": {
+          "p(90)": 8.07,
+          "p(95)": 8.3085,
+          "p(99)": 11.5955,
+          "max": 12.859,
+          "avg": 7.363649800266309,
+          "med": 7.295,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_duration": {
+          "avg": 7.363649800266309,
+          "med": 7.295,
+          "p(90)": 8.07,
+          "p(95)": 8.3085,
+          "p(99)": 11.5955,
+          "max": 12.859
+        },
+        "http_req_sending": {
+          "p(99)": 0.06049999999999997,
+          "max": 0.226,
+          "avg": 0.01973635153129161,
+          "med": 0.017,
+          "p(90)": 0.029,
+          "p(95)": 0.04049999999999997
+        },
+        "vus": {
+          "value": 0,
+          "min": 0,
+          "max": 0
+        },
+        "http_req_tls_handshaking": {
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0,
+          "avg": 0,
+          "med": 0
+        },
+        "iterations": {
+          "count": 751,
+          "rate": 50.03924516031881
+        },
+        "http_req_connecting": {
+          "avg": 0.026508655126497995,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0.32949999999999996,
+          "p(99)": 0.48849999999999993,
+          "max": 0.554
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 751,
+          "value": 0
+        },
+        "vus_max": {
+          "value": 50,
+          "min": 50,
+          "max": 50
+        },
+        "http_req_blocked": {
+          "avg": 0.034447403462050885,
+          "med": 0.004,
+          "p(90)": 0.01,
+          "p(95)": 0.37049999999999983,
+          "p(99)": 0.538,
+          "max": 0.632
+        },
+        "data_sent": {
+          "count": 72847,
+          "rate": 4853.8067805509245
+        },
+        "http_req_receiving": {
+          "avg": 0.5057017310252998,
+          "med": 0.494,
+          "p(90)": 0.647,
+          "p(95)": 0.6869999999999999,
+          "p(99)": 0.7969999999999999,
+          "max": 0.927
+        },
+        "http_req_waiting": {
+          "p(99)": 11.094999999999999,
+          "max": 12.419,
+          "avg": 6.838211717709722,
+          "med": 6.735,
+          "p(90)": 7.485,
+          "p(95)": 7.7795
+        },
+        "http_req_duration{expected_response:true}": {
+          "avg": 7.363649800266309,
+          "med": 7.295,
+          "p(90)": 8.07,
+          "p(95)": 8.3085,
+          "p(99)": 11.5955,
+          "max": 12.859
+        }
+      },
+      "api_responses_observed_in_log_slice": [],
+      "mysql_before": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 11106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 71328
+      },
+      "mysql_after": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 11106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 71328
+      }
+    },
+    {
+      "run_id": 15,
+      "profile": "home",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 20,
+      "duration_seconds": 60,
+      "k6_metrics": {
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "vus_max": {
+          "min": 20,
+          "max": 20,
+          "value": 20
+        },
+        "http_req_connecting": {
+          "p(99)": 0.2961799999999998,
+          "max": 0.447,
+          "avg": 0.005206666666666666,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0
+        },
+        "data_sent": {
+          "count": 111600,
+          "rate": 1859.9619637778408
+        },
+        "iteration_duration": {
+          "p(99)": 27.94372333,
+          "max": 99.179666,
+          "avg": 24.286455685000014,
+          "med": 24.220896,
+          "p(90)": 25.176608299999998,
+          "p(95)": 25.71256635
+        },
+        "data_received": {
+          "count": 380247600,
+          "rate": 6337330.4015932875
+        },
+        "vus": {
+          "value": 0,
+          "min": 0,
+          "max": 0
+        },
+        "http_req_sending": {
+          "p(99)": 0.04,
+          "max": 0.322,
+          "avg": 0.015304166666666648,
+          "med": 0.014,
+          "p(90)": 0.022,
+          "p(95)": 0.026
+        },
+        "http_req_duration": {
+          "p(90)": 24.998,
+          "p(95)": 25.5426,
+          "p(99)": 27.75595,
+          "max": 99.006,
+          "avg": 24.126179166666702,
+          "med": 24.069
+        },
+        "http_reqs": {
+          "count": 1200,
+          "rate": 19.99959100836388
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 1200,
+          "value": 0
+        },
+        "http_req_duration{expected_response:true}": {
+          "avg": 24.126179166666702,
+          "med": 24.069,
+          "p(90)": 24.998,
+          "p(95)": 25.5426,
+          "p(99)": 27.75595,
+          "max": 99.006
+        },
+        "http_req_duration{name:/}": {
+          "p(95)": 25.5426,
+          "p(99)": 27.75595,
+          "max": 99.006,
+          "avg": 24.126179166666702,
+          "med": 24.069,
+          "p(90)": 24.998,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_req_blocked": {
+          "med": 0.004,
+          "p(90)": 0.006,
+          "p(95)": 0.008,
+          "p(99)": 0.35901,
+          "max": 0.509,
+          "avg": 0.009841666666666703
+        },
+        "iterations": {
+          "count": 1200,
+          "rate": 19.99959100836388
+        },
+        "http_req_waiting": {
+          "p(99)": 10.212409999999998,
+          "max": 34.853,
+          "avg": 8.272457500000014,
+          "med": 8.2415,
+          "p(90)": 8.8698,
+          "p(95)": 9.52185
+        },
+        "http_req_receiving": {
+          "p(95)": 16.49925,
+          "p(99)": 18.39784,
+          "max": 65.25,
+          "avg": 15.838417499999977,
+          "med": 15.781,
+          "p(90)": 16.2642
+        }
+      },
+      "api_responses_observed_in_log_slice": [],
+      "mysql_before": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 11106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 71328
+      },
+      "mysql_after": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 11106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 71328
+      }
+    },
+    {
+      "run_id": 16,
+      "profile": "hot",
+      "origin": "http://127.0.0.1:4400",
+      "encoding": "gzip",
+      "target_iterations_per_second": 1200,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "http_req_duration": {
+          "max": 5.94,
+          "avg": 0.51164824176435,
+          "med": 0.484,
+          "p(90)": 0.591,
+          "p(95)": 0.639,
+          "p(99)": 0.949
+        },
+        "http_reqs": {
+          "count": 18001,
+          "rate": 1199.991867173613
+        },
+        "http_req_waiting": {
+          "avg": 0.49381556580189834,
+          "med": 0.467,
+          "p(90)": 0.57,
+          "p(95)": 0.618,
+          "p(99)": 0.934,
+          "max": 5.876
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 18001,
+          "value": 0
+        },
+        "data_sent": {
+          "count": 3775845,
+          "rate": 251707.3102443281
+        },
+        "http_req_blocked": {
+          "avg": 0.0021156046886285722,
+          "med": 0.001,
+          "p(90)": 0.002,
+          "p(95)": 0.002,
+          "p(99)": 0.008,
+          "max": 0.308
+        },
+        "iterations": {
+          "count": 18001,
+          "rate": 1199.991867173613
+        },
+        "vus": {
+          "value": 1,
+          "min": 1,
+          "max": 1
+        },
+        "vus_max": {
+          "max": 100,
+          "value": 100,
+          "min": 100
+        },
+        "http_req_duration{expected_response:true}": {
+          "p(90)": 0.591,
+          "p(95)": 0.639,
+          "p(99)": 0.949,
+          "max": 5.94,
+          "avg": 0.51164824176435,
+          "med": 0.484
+        },
+        "http_req_connecting": {
+          "avg": 0.0007085717460141103,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0.263
+        },
+        "iteration_duration": {
+          "avg": 0.5513174760846581,
+          "med": 0.52225,
+          "p(90)": 0.635084,
+          "p(95)": 0.685583,
+          "p(99)": 1.058792,
+          "max": 6.358792
+        },
+        "http_req_tls_handshaking": {
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0
+        },
+        "http_req_sending": {
+          "avg": 0.005716849063941099,
+          "med": 0.005,
+          "p(90)": 0.008,
+          "p(95)": 0.01,
+          "p(99)": 0.019,
+          "max": 0.383
+        },
+        "http_req_receiving": {
+          "p(90)": 0.015,
+          "p(95)": 0.017,
+          "p(99)": 0.027,
+          "max": 0.163,
+          "avg": 0.012115826898504538,
+          "med": 0.011
+        },
+        "data_received": {
+          "count": 15732874,
+          "rate": 1048792.8919097376
+        },
+        "http_req_duration{name:/api/events}": {
+          "avg": 0.51164824176435,
+          "med": 0.484,
+          "p(90)": 0.591,
+          "p(95)": 0.639,
+          "p(99)": 0.949,
+          "max": 5.94,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/events",
+          "status": 200,
+          "count": 18001
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 11106,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 12,
+        "Innodb_row_lock_time_max": 1,
+        "Innodb_row_lock_waits": 33,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 71328
+      },
+      "mysql_after": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 29107,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 46,
+        "Innodb_row_lock_time_max": 2,
+        "Innodb_row_lock_waits": 128,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 107330
+      }
+    },
+    {
+      "run_id": 17,
+      "profile": "events",
+      "origin": "http://127.0.0.1:4400",
+      "encoding": "gzip",
+      "target_iterations_per_second": 2400,
+      "duration_seconds": 15,
+      "k6_metrics": {
+        "http_req_connecting": {
+          "max": 16.05,
+          "avg": 0.003892057026476578,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0
+        },
+        "data_sent": {
+          "count": 7558507,
+          "rate": 503879.7068227456
+        },
+        "http_req_sending": {
+          "p(99)": 0.02,
+          "max": 6.061,
+          "avg": 0.006245989454006424,
+          "med": 0.005,
+          "p(90)": 0.007,
+          "p(95)": 0.008
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 35843,
+          "value": 0
+        },
+        "http_req_receiving": {
+          "avg": 0.01215191250732318,
+          "med": 0.011,
+          "p(90)": 0.016,
+          "p(95)": 0.022,
+          "p(99)": 0.037,
+          "max": 1.917
+        },
+        "iteration_duration": {
+          "p(99)": 2.3025898599999994,
+          "max": 123.294167,
+          "avg": 0.8332101524425939,
+          "med": 0.375417,
+          "p(90)": 0.5339588,
+          "p(95)": 0.6283541999999996
+        },
+        "http_req_tls_handshaking": {
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0,
+          "avg": 0
+        },
+        "vus_max": {
+          "value": 130,
+          "min": 100,
+          "max": 130
+        },
+        "http_req_blocked": {
+          "med": 0.001,
+          "p(90)": 0.002,
+          "p(95)": 0.002,
+          "p(99)": 0.005,
+          "max": 16.078,
+          "avg": 0.005401919482186891
+        },
+        "data_received": {
+          "rate": 2088366.0926503162,
+          "count": 31326782
+        },
+        "http_req_duration{name:/api/events}": {
+          "med": 0.341,
+          "p(90)": 0.492,
+          "p(95)": 0.584,
+          "p(99)": 2.185059999999998,
+          "max": 123.217,
+          "avg": 0.7923211505733361,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_reqs": {
+          "count": 35843,
+          "rate": 2389.4348886159223
+        },
+        "http_req_waiting": {
+          "avg": 0.7739232486120021,
+          "med": 0.324,
+          "p(90)": 0.473,
+          "p(95)": 0.564,
+          "p(99)": 2.1441199999999956,
+          "max": 123.096
+        },
+        "iterations": {
+          "count": 35843,
+          "rate": 2389.4348886159223
+        },
+        "http_req_duration": {
+          "p(99)": 2.185059999999998,
+          "max": 123.217,
+          "avg": 0.7923211505733361,
+          "med": 0.341,
+          "p(90)": 0.492,
+          "p(95)": 0.584
+        },
+        "http_req_duration{expected_response:true}": {
+          "avg": 0.7923211505733361,
+          "med": 0.341,
+          "p(90)": 0.492,
+          "p(95)": 0.584,
+          "p(99)": 2.185059999999998,
+          "max": 123.217
+        },
+        "vus": {
+          "value": 1,
+          "min": 0,
+          "max": 2
+        },
+        "dropped_iterations": {
+          "count": 158,
+          "rate": 10.532899377878966
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/events",
+          "status": 200,
+          "count": 35843
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 938,
+        "direct/visits": 2108,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 937,
+        "facebook/visits": 2105,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 937,
+        "instagram/visits": 29107,
+        "other/signups": 1501,
+        "other/ticketClicks": 937,
+        "other/visits": 2104,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 937,
+        "poster/visits": 2104,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 937,
+        "whatsapp/visits": 2105,
+        "Innodb_row_lock_time": 46,
+        "Innodb_row_lock_time_max": 2,
+        "Innodb_row_lock_waits": 128,
+        "Max_used_connections": 14,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 107330
+      },
+      "mysql_after": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 3925,
+        "direct/visits": 5095,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 3924,
+        "facebook/visits": 5092,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 3924,
+        "instagram/visits": 32094,
+        "other/signups": 1501,
+        "other/ticketClicks": 3923,
+        "other/visits": 5091,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 3924,
+        "poster/visits": 5091,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 3924,
+        "whatsapp/visits": 5092,
+        "Innodb_row_lock_time": 452,
+        "Innodb_row_lock_time_max": 33,
+        "Innodb_row_lock_waits": 269,
+        "Max_used_connections": 32,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 179016
+      }
+    },
+    {
+      "run_id": 18,
+      "profile": "health",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 100,
+      "duration_seconds": 8,
+      "k6_metrics": {
+        "data_sent": {
+          "count": 82400,
+          "rate": 10295.945971273812
+        },
+        "http_req_duration{expected_response:true}": {
+          "max": 6.475,
+          "avg": 1.7217037499999983,
+          "med": 1.561,
+          "p(90)": 2.3985000000000003,
+          "p(95)": 3.1761,
+          "p(99)": 4.426819999999998
+        },
+        "vus_max": {
+          "value": 100,
+          "min": 100,
+          "max": 100
+        },
+        "http_req_connecting": {
+          "med": 0,
+          "p(90)": 0.35130000000000006,
+          "p(95)": 0.4551499999999999,
+          "p(99)": 0.55909,
+          "max": 0.679,
+          "avg": 0.054618749999999994
+        },
+        "http_req_sending": {
+          "p(90)": 0.051,
+          "p(95)": 0.061,
+          "p(99)": 0.08501,
+          "max": 0.251,
+          "avg": 0.025513749999999932,
+          "med": 0.02
+        },
+        "http_req_waiting": {
+          "max": 6.307,
+          "avg": 1.6547000000000012,
+          "med": 1.4955,
+          "p(90)": 2.2996000000000003,
+          "p(95)": 3.0566999999999998,
+          "p(99)": 4.329949999999999
+        },
+        "data_received": {
+          "count": 717600,
+          "rate": 89664.69452653018
+        },
+        "iterations": {
+          "rate": 99.960640497804,
+          "count": 800
+        },
+        "http_req_duration": {
+          "avg": 1.7217037499999983,
+          "med": 1.561,
+          "p(90)": 2.3985000000000003,
+          "p(95)": 3.1761,
+          "p(99)": 4.426819999999998,
+          "max": 6.475
+        },
+        "iteration_duration": {
+          "p(99)": 4.949230249999999,
+          "max": 7.23225,
+          "avg": 1.97833370875,
+          "med": 1.7796875,
+          "p(90)": 2.770029700000001,
+          "p(95)": 3.7639958499999997
+        },
+        "http_reqs": {
+          "count": 800,
+          "rate": 99.960640497804
+        },
+        "http_req_tls_handshaking": {
+          "max": 0,
+          "avg": 0,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0
+        },
+        "http_req_receiving": {
+          "p(90)": 0.056,
+          "p(95)": 0.07004999999999997,
+          "p(99)": 0.09920999999999985,
+          "max": 0.284,
+          "avg": 0.041490000000000006,
+          "med": 0.038
+        },
+        "http_req_blocked": {
+          "p(95)": 0.50905,
+          "p(99)": 0.6321199999999999,
+          "max": 0.891,
+          "avg": 0.06797000000000006,
+          "med": 0.005,
+          "p(90)": 0.40400000000000036
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 800,
+          "value": 0
+        },
+        "vus": {
+          "min": 0,
+          "max": 1,
+          "value": 1
+        },
+        "http_req_duration{name:/api/health}": {
+          "avg": 1.7217037499999983,
+          "med": 1.561,
+          "p(90)": 2.3985000000000003,
+          "p(95)": 3.1761,
+          "p(99)": 4.426819999999998,
+          "max": 6.475,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        }
+      },
+      "api_responses_observed_in_log_slice": [
+        {
+          "route": "/api/health",
+          "status": 200,
+          "count": 800
+        }
+      ],
+      "mysql_before": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 3925,
+        "direct/visits": 5095,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 3924,
+        "facebook/visits": 5092,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 3924,
+        "instagram/visits": 32094,
+        "other/signups": 1501,
+        "other/ticketClicks": 3923,
+        "other/visits": 5091,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 3924,
+        "poster/visits": 5091,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 3924,
+        "whatsapp/visits": 5092,
+        "Innodb_row_lock_time": 452,
+        "Innodb_row_lock_time_max": 33,
+        "Innodb_row_lock_waits": 269,
+        "Max_used_connections": 32,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 179016
+      },
+      "mysql_after": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 3925,
+        "direct/visits": 5095,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 3924,
+        "facebook/visits": 5092,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 3924,
+        "instagram/visits": 32094,
+        "other/signups": 1501,
+        "other/ticketClicks": 3923,
+        "other/visits": 5091,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 3924,
+        "poster/visits": 5091,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 3924,
+        "whatsapp/visits": 5092,
+        "Innodb_row_lock_time": 452,
+        "Innodb_row_lock_time_max": 33,
+        "Innodb_row_lock_waits": 269,
+        "Max_used_connections": 32,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 179016
+      }
+    },
+    {
+      "run_id": 19,
+      "profile": "mixed",
+      "origin": "http://127.0.0.1:4300",
+      "encoding": "gzip",
+      "target_iterations_per_second": 15,
+      "duration_seconds": 60,
+      "k6_metrics": {
+        "vus_max": {
+          "value": 15,
+          "min": 15,
+          "max": 15
+        },
+        "data_received": {
+          "count": 286352032,
+          "rate": 4770039.454034837
+        },
+        "vus": {
+          "value": 0,
+          "min": 0,
+          "max": 0
+        },
+        "http_req_tls_handshaking": {
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0,
+          "max": 0,
+          "avg": 0,
+          "med": 0
+        },
+        "http_req_receiving": {
+          "med": 0.0625,
+          "p(90)": 16.6403,
+          "p(95)": 16.8173,
+          "p(99)": 17.86544,
+          "max": 64.499,
+          "avg": 7.971484307359315
+        },
+        "http_req_connecting": {
+          "max": 0.438,
+          "avg": 0.0026942640692640693,
+          "med": 0,
+          "p(90)": 0,
+          "p(95)": 0,
+          "p(99)": 0
+        },
+        "data_sent": {
+          "count": 281957,
+          "rate": 4696.827205826499
+        },
+        "http_req_duration{expected_response:true}": {
+          "med": 3.6975,
+          "p(90)": 25.545,
+          "p(95)": 25.8162,
+          "p(99)": 27.4102,
+          "max": 182.879,
+          "avg": 13.650623376623335
+        },
+        "http_req_duration{name:/api/events}": {
+          "p(90)": 3.226,
+          "p(95)": 3.453,
+          "p(99)": 4.725,
+          "max": 182.879,
+          "avg": 2.854770255271917,
+          "med": 2.328,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "http_reqs": {
+          "count": 1848,
+          "rate": 30.783902071476756
+        },
+        "http_req_duration": {
+          "p(99)": 27.4102,
+          "max": 182.879,
+          "avg": 13.650623376623335,
+          "med": 3.6975,
+          "p(90)": 25.545,
+          "p(95)": 25.8162
+        },
+        "http_req_duration{name:/}": {
+          "avg": 25.02073695893448,
+          "med": 25.057,
+          "p(90)": 25.811,
+          "p(95)": 26.281,
+          "p(99)": 27.867,
+          "max": 102.221,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        },
+        "iterations": {
+          "count": 901,
+          "rate": 15.008818055411556
+        },
+        "http_req_blocked": {
+          "p(95)": 0.008,
+          "p(99)": 0.022299999999999837,
+          "max": 0.49,
+          "avg": 0.0070546536796536954,
+          "med": 0.004,
+          "p(90)": 0.006
+        },
+        "http_req_sending": {
+          "p(99)": 0.04,
+          "max": 0.113,
+          "avg": 0.01831872294372285,
+          "med": 0.017,
+          "p(90)": 0.025,
+          "p(95)": 0.027
+        },
+        "http_req_waiting": {
+          "p(99)": 10.37178,
+          "max": 182.817,
+          "avg": 5.660820346320346,
+          "med": 3.627,
+          "p(90)": 8.9533,
+          "p(95)": 9.194
+        },
+        "http_req_failed": {
+          "passes": 0,
+          "fails": 1848,
+          "value": 0
+        },
+        "iteration_duration": {
+          "p(99)": 34.249917,
+          "max": 207.834042,
+          "avg": 28.261964122086553,
+          "med": 27.697667,
+          "p(90)": 29.423125,
+          "p(95)": 30.582333
+        },
+        "http_req_duration{name:/api/alerts}": {
+          "avg": 2.4026086956521735,
+          "med": 2.3225,
+          "p(90)": 3.1045000000000003,
+          "p(95)": 3.3019999999999996,
+          "p(99)": 4.535449999999999,
+          "max": 4.733,
+          "thresholds": {
+            "p(99)>=0": false
+          }
+        }
+      },
+      "api_responses_observed_in_log_slice": [],
+      "mysql_before": {
+        "signup_rows": 8418,
+        "direct/signups": 1306,
+        "direct/ticketClicks": 3925,
+        "direct/visits": 5095,
+        "facebook/signups": 1305,
+        "facebook/ticketClicks": 3924,
+        "facebook/visits": 5092,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 3924,
+        "instagram/visits": 32094,
+        "other/signups": 1501,
+        "other/ticketClicks": 3923,
+        "other/visits": 5091,
+        "poster/signups": 1306,
+        "poster/ticketClicks": 3924,
+        "poster/visits": 5091,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 3924,
+        "whatsapp/visits": 5092,
+        "Innodb_row_lock_time": 452,
+        "Innodb_row_lock_time_max": 33,
+        "Innodb_row_lock_waits": 269,
+        "Max_used_connections": 32,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9364,
+        "campaigncount/writes": 179016
+      },
+      "mysql_after": {
+        "signup_rows": 8459,
+        "direct/signups": 1320,
+        "direct/ticketClicks": 3925,
+        "direct/visits": 5246,
+        "facebook/signups": 1318,
+        "facebook/ticketClicks": 3924,
+        "facebook/visits": 5242,
+        "instagram/signups": 1500,
+        "instagram/ticketClicks": 3924,
+        "instagram/visits": 32244,
+        "other/signups": 1501,
+        "other/ticketClicks": 3923,
+        "other/visits": 5241,
+        "poster/signups": 1320,
+        "poster/ticketClicks": 3924,
+        "poster/visits": 5241,
+        "whatsapp/signups": 1500,
+        "whatsapp/ticketClicks": 3924,
+        "whatsapp/visits": 5242,
+        "Innodb_row_lock_time": 452,
+        "Innodb_row_lock_time_max": 33,
+        "Innodb_row_lock_waits": 269,
+        "Max_used_connections": 32,
+        "Threads_running": 2,
+        "_prisma_migrations/writes": 3,
+        "ticketalert/writes": 9410,
+        "campaigncount/writes": 180900
+      }
+    }
+  ]
+}

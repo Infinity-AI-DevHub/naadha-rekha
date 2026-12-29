@@ -1,10 +1,10 @@
 import Script from 'next/script';
 import { readApprovedUi } from '../lib/approved-ui';
-import { websiteStructuredData } from '../lib/site-seo';
+import { homepageStructuredData } from '../lib/site-seo';
 
 export default async function Home() {
   const { stylesheet, markup } = await readApprovedUi();
-  const structuredData = websiteStructuredData();
+  const structuredData = homepageStructuredData();
   return (
     <>
       {structuredData && (

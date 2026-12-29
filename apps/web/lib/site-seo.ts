@@ -2,8 +2,16 @@ import type { Metadata } from 'next';
 
 const name = 'Naada Rekha';
 const title = 'Naada Rekha Live in Concert | නාද රේඛා';
+const event = {
+  name: 'Naada Rekha Live in Concert',
+  date: '2027-03-26',
+  venue: 'Colombo Lotus Tower',
+  streetAddress: '320, Dr. D. R. Wijewardena Mawatha',
+  city: 'Colombo',
+  country: 'LK',
+};
 const description =
-  'Explore the Naada Rekha concert lineup and venue information, and sign up for ticket updates. Presented by VkV Design & Construction.';
+  'Naada Rekha Live in Concert takes place on 26 March 2027 at Lotus Tower, Colombo. Explore the lineup and sign up for ticket updates.';
 const image = {
   url: '/naada-rekha-stage.jpg',
   width: 1774,
@@ -64,14 +72,42 @@ export const siteMetadata: Metadata = {
   }),
 };
 
-export function websiteStructuredData() {
+export function homepageStructuredData() {
   if (!siteIndexable || !siteOrigin) return null;
   return {
     '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name,
-    alternateName: 'නාද රේඛා',
-    url: siteOrigin.href,
-    inLanguage: 'en',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        name,
+        alternateName: 'නාද රේඛා',
+        url: siteOrigin.href,
+        inLanguage: 'en',
+      },
+      {
+        '@type': 'MusicEvent',
+        name: event.name,
+        startDate: event.date,
+        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+        eventStatus: 'https://schema.org/EventScheduled',
+        url: siteOrigin.href,
+        image: [new URL(image.url, siteOrigin).href],
+        description,
+        location: {
+          '@type': 'Place',
+          name: event.venue,
+          address: {
+            '@type': 'PostalAddress',
+            streetAddress: event.streetAddress,
+            addressLocality: event.city,
+            addressCountry: event.country,
+          },
+        },
+        organizer: {
+          '@type': 'Organization',
+          name: 'VkV Design & Construction',
+        },
+      },
+    ],
   };
 }

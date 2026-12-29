@@ -791,7 +791,9 @@ section{scroll-margin-top:82px}
 .footer-top{margin-top:12px;min-height:42px;padding:6px 12px;font-size:.79rem}
 .footer-top span{transition:translate .25s}
 .footer-top:hover span{translate:0 -3px}
-.motion .footer-brand[data-reveal]:not(.is-visible):not(:focus-within){transform:translateY(22px) scale(.96)}
+.footer-credits{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:clamp(24px,4vw,48px);padding-top:16px;border-top:1px solid #e8b58a55;color:var(--muted);font-size:.8rem}
+.footer-credits p{margin:0}
+.footer-credits a{color:var(--gold);text-decoration:underline;text-underline-offset:.2em}
 @media(max-width:780px){.concert-footer .footer-content{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
 @media(max-width:440px){.concert-footer .footer-content{grid-template-columns:1fr}}
 
@@ -861,7 +863,7 @@ section{scroll-margin-top:82px}
       <h1 class="sinhala-title" lang="si"><span>නාද</span> <span>රේඛා</span></h1>
       <p class="subtitle"><span class="logo-wave" aria-hidden="true"></span>Live in Concert<span class="logo-wave" aria-hidden="true"></span></p>
     </div>
-    <p class="details">2027 <span aria-hidden="true">·</span> Homagama <span aria-hidden="true">·</span> Date &amp; venue to be confirmed</p>
+    <p class="details"><time datetime="2027-03-26">26 March 2027</time> <span aria-hidden="true">·</span> Lotus Tower, Colombo</p>
     <div class="actions">
       <button class="button" type="button" data-open-alerts>Get Ticket Alerts <span aria-hidden="true">↗</span></button>
       <a class="button" href="#tickets" data-launch-only data-ticket-link hidden>Buy Tickets <span aria-hidden="true">↗</span></a>
@@ -874,10 +876,10 @@ section{scroll-margin-top:82px}
   <section class="countdown" aria-labelledby="countdown-title">
     <div class="wrap count-layout">
       <div data-reveal>
-        <h2 class="section-title" id="countdown-title">Countdown to<br>showtime</h2>
-        <p class="intro" id="count-note">Demo countdown · 26 March 2027 at 7:00 PM Sri Lanka time. Event date pending confirmation.</p>
+        <h2 class="section-title" id="countdown-title">Countdown to<br>concert day</h2>
+        <p class="intro" id="count-note">26 March 2027, Sri Lanka time. Show time to be announced.</p>
       </div>
-      <div class="clock-grid" id="event-clock" role="timer" aria-labelledby="countdown-title" aria-describedby="count-note" data-start="2027-03-26T19:00:00+05:30">
+      <div class="clock-grid" id="event-clock" role="timer" aria-labelledby="countdown-title" aria-describedby="count-note" data-start="2027-03-26T00:00:00+05:30">
         <div class="clock-tile" data-reveal><strong data-unit="days"><span class="flap-value" aria-hidden="true">—</span></strong><span>Days</span></div>
         <div class="clock-tile" data-reveal><strong data-unit="hours"><span class="flap-value" aria-hidden="true">—</span></strong><span>Hours</span></div>
         <div class="clock-tile" data-reveal><strong data-unit="minutes"><span class="flap-value" aria-hidden="true">—</span></strong><span>Minutes</span></div>
@@ -980,18 +982,18 @@ section{scroll-margin-top:82px}
   <section class="venue" id="venue" aria-labelledby="venue-title">
     <div class="wrap venue-layout">
       <div class="venue-copy" data-reveal>
-        <p class="eyebrow">Proposed venue</p>
-        <h2 class="section-title" id="venue-title">Space Park<br><span>Homagama</span></h2>
+        <p class="eyebrow">Concert venue</p>
+        <h2 class="section-title" id="venue-title">Lotus Tower<br><span>Colombo</span></h2>
         <div class="venue-location">
           <span class="venue-pin" aria-hidden="true"></span>
-          <div><strong>Homagama, Sri Lanka</strong><p>Venue and entry details pending confirmation.</p></div>
+          <div><strong>Colombo, Sri Lanka</strong><p>320, Dr. D. R. Wijewardena Mawatha. Entry details to be announced.</p></div>
         </div>
-        <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Space+Park+Homagama+Sri+Lanka" target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
+        <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Colombo+Lotus+Tower+Sri+Lanka" target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
       </div>
       <div class="venue-map" data-reveal style="--delay:130ms">
-        <div class="map-frame-heading"><span class="venue-pin" aria-hidden="true"></span><span>Space Park, Homagama</span></div>
+        <div class="map-frame-heading"><span class="venue-pin" aria-hidden="true"></span><span>Lotus Tower, Colombo</span></div>
         <div class="map-window">
-          <iframe title="Google Maps search for Space Park Homagama" src="https://maps.google.com/maps?q=Space%20Park%20Homagama%20Sri%20Lanka&amp;t=&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe title="Google Maps search for Colombo Lotus Tower" src="https://maps.google.com/maps?q=Colombo%20Lotus%20Tower%20Sri%20Lanka&amp;t=&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -1028,11 +1030,11 @@ section{scroll-margin-top:82px}
 </div>
 <footer class="concert-footer" aria-label="Event footer">
   <div class="wrap footer-content">
-    <div class="footer-brand" data-reveal>
+    <div class="footer-brand">
       <a href="#home" class="footer-wordmark" lang="si">නාද රේඛා</a>
       <span class="footer-tagline">Live in Concert</span>
     </div>
-    <div class="footer-organizer" data-reveal style="--delay:100ms">
+    <div class="footer-organizer">
       <h2 class="eyebrow">Organizer</h2>
       <address>
         <strong>VkV Design &amp; Construction</strong>
@@ -1041,7 +1043,7 @@ section{scroll-margin-top:82px}
         <a href="mailto:vkvdesignconstruction@gmail.com">vkvdesignconstruction@gmail.com</a>
       </address>
     </div>
-    <div class="footer-actions" data-reveal style="--delay:180ms">
+    <div class="footer-actions">
       <h2 class="eyebrow">Share the concert</h2>
       <div class="footer-social">
         <a href="https://wa.me/?text=Naada%20Rekha%20Live%20in%20Concert%202027" target="_blank" rel="noopener noreferrer" data-whatsapp-share>WhatsApp <span aria-hidden="true">↗</span></a>
@@ -1049,6 +1051,10 @@ section{scroll-margin-top:82px}
       </div>
       <a class="button ghost footer-top" href="#home">Back to Top <span aria-hidden="true">↑</span></a>
     </div>
+  </div>
+  <div class="wrap footer-credits">
+    <p>&copy; VkV Design &amp; Construction (Pvt) Ltd</p>
+    <p>Developed by <a href="https://iinfinityai.com" target="_blank" rel="noopener noreferrer">Infinity AI (Pvt) Ltd</a></p>
   </div>
 </footer>
 <dialog class="ticket-preview" aria-labelledby="pass-title">
@@ -3751,7 +3757,7 @@ var qrcode = function() {
   }
 
   attachPassTilt();
-  if (document.body.dataset.production !== 'true') updateClock();
+  updateClock();
   if (!motionPreference.matches && 'IntersectionObserver' in window) {
     document.documentElement.classList.add('motion');
     const observer = new IntersectionObserver((entries) => {
@@ -3858,9 +3864,6 @@ var qrcode = function() {
     document.querySelector('#start-checkout').hidden = true;
     document.querySelector('.preview-details > p').textContent =
       'Ticket sales will open after the organizer confirms prices and availability.';
-    document.querySelector('#count-note').textContent = 'The event date is pending confirmation.';
-    document.querySelector('#event-clock').hidden = true;
-    document.querySelector('#countdown-title').textContent = 'Show date to be announced';
   }
   const channels = { instagram: 'Instagram', facebook: 'Facebook ads', whatsapp: 'WhatsApp', poster: 'Printed poster', direct: 'Direct', other: 'Other' };
   const requestedSource = (marketingParams.get('utm_source') || 'direct').toLowerCase();

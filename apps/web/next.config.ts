@@ -11,6 +11,20 @@ if (
 const config: NextConfig = {
   poweredByHeader: false,
   turbopack: { root: process.cwd() + '/../..' },
+  async headers() {
+    return [
+      {
+        source:
+          '/concert-images/:file([a-z0-9-]+\\.[0-9a-f]{16}\\.(?:jpg|webp))',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+    ];
+  },
   async rewrites() {
     return [
       { source: '/api/:path*', destination: apiOrigin.origin + '/api/:path*' },

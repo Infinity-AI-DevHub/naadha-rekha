@@ -25,3 +25,53 @@ model CampaignCount {
 
   @@id([source, event])
 }
+
+enum BookingHoldState {
+  HELD
+  EXPIRED
+}
+
+enum HoldRequestOutcome {
+  RESERVED
+  UNAVAILABLE
+}
+
+model BookingInventoryPool {
+  id        String @id @db.VarChar(64)
+  capacity  Int
+  available Int
+  held      Int    @default(0)
+  committed Int    @default(0)
+
+  holds BookingHold[]
+}
+
+model BookingHoldRequest {
+  subjectId String              @db.VarChar(64)
+  key       String              @db.VarChar(64)
+  poolId    String              @db.VarChar(64)
+  quantity  Int
+  outcome   HoldRequestOutcome?
+  hold      BookingHold?
+
+  @@id([subjectId, key])
+}
+
+model BookingHold {
+  id          String           @id @db.Char(36)
+  subjectId   String           @db.VarChar(64)
+  requestKey  String           @db.VarChar(64)
+  poolId      String           @db.VarChar(64)
+  quantity    Int
+  state       BookingHoldState @default(HELD)
+  createdAt   DateTime         @db.DateTime(3)
+  expiresAt   DateTime         @db.DateTime(3)
+  expiredAt   DateTime?        @db.DateTime(3)
+
+  request BookingHoldRequest @relation(fields: [subjectId, requestKey], references: [subjectId, key], onDelete: Restrict, onUpdate: Restrict)
+  pool    BookingInventoryPool @relation(fields: [poolId], references: [id], onDelete: Restrict, onUpdate: Restrict)
+
+  @@unique([subjectId, requestKey])
+  @@index([state, expiresAt, id])
+  @@index([poolId])
+}
