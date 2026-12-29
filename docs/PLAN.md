@@ -1,0 +1,8 @@
+# Implementation plan
+
+1. Migrate the approved prototype to the TypeScript monorepo. Confirm layout and behavior match the design.
+2. Verify prelaunch alerts and attribution against isolated MySQL 8. Port the UI incrementally while checking mobile and desktop behavior.
+3. Add organizer authentication and reporting, then implement inventory, checkout, payment confirmation, ticket issuance and gate scanning. Confirm provider and event inputs before payment work.
+4. Complete security, accessibility, load, observability, backup and restore checks. Review staging and request deployment authorization.
+
+See [Tasks](TASKS.md) for acceptance criteria and [progress](PROGRESS.md) for evidence.

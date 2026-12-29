@@ -3751,7 +3751,7 @@ var qrcode = function() {
   }
 
   attachPassTilt();
-  updateClock();
+  if (document.body.dataset.production !== 'true') updateClock();
   if (!motionPreference.matches && 'IntersectionObserver' in window) {
     document.documentElement.classList.add('motion');
     const observer = new IntersectionObserver((entries) => {
@@ -3850,7 +3850,18 @@ var qrcode = function() {
     });
   }
 
+  const productionMode = document.body.dataset.production === 'true';
   const marketingParams = new URLSearchParams(location.search);
+  if (productionMode) {
+    document.querySelector('#alert-dialog > p').textContent =
+      'Sign up to receive ticket updates from the Naada Rekha organizer.';
+    document.querySelector('#start-checkout').hidden = true;
+    document.querySelector('.preview-details > p').textContent =
+      'Ticket sales will open after the organizer confirms prices and availability.';
+    document.querySelector('#count-note').textContent = 'The event date is pending confirmation.';
+    document.querySelector('#event-clock').hidden = true;
+    document.querySelector('#countdown-title').textContent = 'Show date to be announced';
+  }
   const channels = { instagram: 'Instagram', facebook: 'Facebook ads', whatsapp: 'WhatsApp', poster: 'Printed poster', direct: 'Direct', other: 'Other' };
   const requestedSource = (marketingParams.get('utm_source') || 'direct').toLowerCase();
   const sourceChannel = Object.hasOwn(channels, requestedSource) ? requestedSource : 'other';
@@ -3871,13 +3882,22 @@ var qrcode = function() {
   }
 
   function recordMetric(metric) {
+    if (productionMode) {
+      if (metric === 'visits' || metric === 'ticketClicks') {
+        fetch('/api/events', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ source: sourceChannel, event: metric }), keepalive: true,
+        }).catch(() => {});
+      }
+      return;
+    }
     const counts = metrics[sourceChannel] ||= {};
     counts[metric] = (counts[metric] || 0) + 1;
     try { localStorage.setItem(metricsKey, JSON.stringify(metrics)); } catch {}
     showMetrics();
   }
 
-  const launchDemo = marketingParams.get('mode') === 'launch';
+  const launchDemo = !productionMode && marketingParams.get('mode') === 'launch';
   if (launchDemo) {
     document.body.classList.add('launch-demo');
     document.querySelectorAll('[data-launch-only]').forEach(element => { element.hidden = false; });
@@ -3916,17 +3936,39 @@ var qrcode = function() {
       alertDialog.showModal();
     });
   });
-  alertForm.addEventListener('submit', event => {
+  alertForm.addEventListener('submit', async event => {
     event.preventDefault();
     const phoneDigits = alertContact.value.replace(/[^0-9]/g, '');
     if (alertChannel.value === 'whatsapp' && (!/^\+?[0-9 ()-]+$/.test(alertContact.value.trim()) || phoneDigits.length < 7 || phoneDigits.length > 15)) {
       alertResult.textContent = 'Enter a valid WhatsApp phone number.';
       return;
     }
-    recordMetric('signups');
+    if (productionMode) {
+      const submit = alertForm.querySelector('[type="submit"]');
+      if (submit.disabled) return;
+      submit.disabled = true;
+      try {
+        const response = await fetch('/api/alerts', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ channel: alertChannel.value, contact: alertContact.value, consent: true, source: sourceChannel }),
+        });
+        const result = await response.json();
+        if (!response.ok) {
+          alertResult.textContent = result.error || 'Could not save your signup.';
+          return;
+        }
+      } catch {
+        alertResult.textContent = 'Could not save your signup. Please try again.';
+        return;
+      } finally {
+        submit.disabled = false;
+      }
+    } else {
+      recordMetric('signups');
+    }
     alertForm.reset();
     alertForm.hidden = true;
-    alertResult.textContent = 'Demo signup complete. Your contact details were not saved.';
+    alertResult.textContent = productionMode ? 'You’re signed up for ticket updates.' : 'Demo signup complete. Your contact details were not saved.';
     alertDialog.querySelector('[method="dialog"] button').focus();
   });
 
@@ -3944,7 +3986,7 @@ var qrcode = function() {
 
   checkoutQuantity.addEventListener('change', updateCheckoutTotal);
   document.querySelector('#start-checkout').addEventListener('click', () => {
-    if (!orderPass) return;
+    if (productionMode || !orderPass) return;
     passDialog.close();
     checkoutForm.reset();
     checkoutForm.hidden = false;
@@ -3996,7 +4038,7 @@ var qrcode = function() {
   const campaignDestination = document.querySelector('#campaign-destination');
   const campaignURL = document.querySelector('#campaign-url');
   const campaignStatus = document.querySelector('#campaign-status');
-  if (marketingParams.has('campaign-tools')) {
+  if (marketingParams.has('campaign-tools') && !productionMode) {
     campaignTools.hidden = false;
     if (location.protocol === 'https:' || location.protocol === 'http:') {
       campaignBase.value = location.origin + location.pathname;

@@ -1,0 +1,27 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model TicketAlert {
+  channel   String   @db.VarChar(12)
+  contact   String   @db.VarChar(254)
+  source    String   @db.VarChar(20)
+  consent   String   @db.VarChar(160)
+  createdAt DateTime @default(now())
+
+  @@id([channel, contact])
+  @@index([createdAt])
+}
+
+model CampaignCount {
+  source String @db.VarChar(20)
+  event  String @db.VarChar(20)
+  count  Int    @default(0)
+
+  @@id([source, event])
+}

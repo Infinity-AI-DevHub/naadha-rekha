@@ -1,0 +1,29 @@
+{
+  "name": "@naada/api",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm build && node --watch dist/main.js",
+    "build": "prisma generate && tsc -p tsconfig.build.json",
+    "start": "node dist/main.js",
+    "typecheck": "prisma generate && tsc --noEmit",
+    "test": "prisma generate && vitest run",
+    "migrate:deploy": "prisma migrate deploy"
+  },
+  "dependencies": {
+    "@fastify/helmet": "^13.0.0",
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/platform-fastify": "^11.0.0",
+    "@nestjs/swagger": "^11.0.0",
+    "@prisma/client": "6.19.3",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "prisma": "6.19.3",
+    "typescript": "~5.9.3",
+    "vitest": "^4.0.0"
+  }
+}
