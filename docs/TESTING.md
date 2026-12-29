@@ -5,3 +5,5 @@ Run `pnpm build`, `pnpm typecheck` and `pnpm test`. Vitest covers public validat
 Observed locally on Node.js 24.22.2: builds and strict type checks passed, three Vitest contracts passed, and Chrome loaded the built App Router site with an artist deep link. An isolated MySQL 8.4 smoke run applied the migration and verified health, Swagger JSON, consent validation and concurrent duplicate suppression. The database smoke is not yet automated in CI.
 
 ESLint and Prettier checks were run locally. The dependency audit reported no known vulnerabilities after applying and verifying the scoped Prisma configuration overrides.
+
+NR-007 verified two prerendered Next.js builds. The indexable build emitted the canonical URL, Open Graph image, WebSite JSON-LD and non-empty sitemap. The review build emitted `noindex, nofollow` and an empty sitemap. Strict type checks, lint and current Vitest contracts passed.

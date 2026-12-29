@@ -8,3 +8,5 @@
 | NR-004 | P0 | Blocked | Implement bookings, agreed payment gateway, webhook verification, idempotency, outbox, QR tickets and gate scanning. Requires confirmed event, inventory and merchant provider. |
 | NR-005 | P0 | Pending | Add Redis throttling, BullMQ jobs, observability, security checks, regression and load tests, Nginx and operational runbooks. Complete staging, restore and deployment gates. |
 | NR-006 | P1 | In progress | ESLint, Prettier, Husky and lint-staged are configured. Adopt React Hook Form, TanStack Query, Zustand and Lucide when migrating the corresponding UI. |
+| NR-007 | P1 | Completed (SEO foundation) | Metadata, social preview, canonical URLs, sitemap, robots and WebSite JSON-LD. Check prerendered HTML in indexable and review builds. |
+| NR-008 | P1 | Blocked | Add validated Event structured data and confirm Search Console publication after the date, venue and production domain are approved. |

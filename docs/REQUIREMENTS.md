@@ -8,3 +8,5 @@
 | Secure, observable and recoverable release | NR-005 | Staging deployment, scanning, load and restore evidence |
 
 The event date, venue, prices, capacities, refund terms, notification providers and merchant credentials require organizer confirmation.
+
+SEO and social previews map to NR-007. Approved production indexing and Event structured data map to NR-008.

@@ -6,3 +6,5 @@
 4. Complete security, accessibility, load, observability, backup and restore checks. Review staging and request deployment authorization.
 
 See [Tasks](TASKS.md) for acceptance criteria and [progress](PROGRESS.md) for evidence.
+
+Prepare metadata and crawl controls before launch. Publish the sitemap and add Event structured data after the organizer approves the production origin and event details. See [SEO](SEO.md).

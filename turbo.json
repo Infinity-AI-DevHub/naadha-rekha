@@ -2,7 +2,7 @@
   "$schema": "https://turbo.build/schema.json",
   "tasks": {
     "dev": { "cache": false, "persistent": true },
-    "build": { "dependsOn": ["^build"], "outputs": ["dist/**", ".next/**", "!.next/cache/**"], "inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/index.html"], "env": ["API_ORIGIN"] },
+    "build": { "dependsOn": ["^build"], "outputs": ["dist/**", ".next/**", "!.next/cache/**"], "inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/index.html"], "env": ["API_ORIGIN", "NEXT_PUBLIC_SITE_URL", "SITE_INDEXABLE"] },
     "typecheck": { "outputs": [] },
     "test": { "outputs": [] }
   }

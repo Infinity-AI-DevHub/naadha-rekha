@@ -16,5 +16,18 @@ export async function readApprovedUi() {
   const script = [...body.matchAll(scriptPattern)]
     .map((match) => match[1])
     .join('\n;\n');
-  return { stylesheet, markup: body.replace(scriptPattern, ''), script };
+  const markup = body
+    .replace(scriptPattern, '')
+    .replace('Countdown to<br>showtime', 'Show date to be announced')
+    .replace(
+      /(<p class="intro" id="count-note">)[^<]+/,
+      '$1The event date is pending confirmation.',
+    )
+    .replace('id="event-clock"', 'id="event-clock" hidden')
+    .replace(/ data-start="[^"]+"/, '')
+    .replace(
+      'id="start-checkout">Try demo checkout',
+      'id="start-checkout" hidden>Continue to checkout',
+    );
+  return { stylesheet, markup, script };
 }

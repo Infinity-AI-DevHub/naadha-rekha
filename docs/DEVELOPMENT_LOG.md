@@ -9,3 +9,10 @@
 - An isolated local MySQL 8.4 instance accepted the versioned migration. The Fastify API returned health and OpenAPI responses, rejected signup without consent and client-supplied order events, and stored one signup and one attribution count across concurrent duplicates.
 - NR-006 added application linting, formatting and a Husky/lint-staged hook. Remaining React tooling follows the component migration in NR-002.
 - Dependency audit initially flagged two high-severity transitive advisories in Prisma's config tooling. Scoped pnpm overrides keep the existing Prisma connector and select patched deepmerge-ts and Effect versions. The audit, build, strict type checks and Vitest passed after the lockfile update.
+
+### NR-007 Search and sharing
+
+- Added centralized Next.js metadata configuration, canonical URLs, a stage image for social cards, sitemap and robots routes, and WebSite JSON-LD for the indexable build.
+- Suppressed the proposal countdown and demo checkout controls in prerendered production output. The standalone design reference retains its demo behavior.
+- Added independent review and public-build configuration. Event metadata is deferred until the organizer confirms the required details.
+- Verified generated HTML and crawl files in both modes. The indexable build emitted canonical and social URLs, structured data and sitemap discovery. The review build emitted noindex and an empty sitemap. Lint, strict type checks and existing Vitest contracts passed.

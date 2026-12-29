@@ -1,12 +1,8 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
+import { siteMetadata } from '../lib/site-seo';
 
-export const metadata: Metadata = {
-  title: 'Naada Rekha | Live in Concert',
-  description:
-    'Discover the Naada Rekha concert lineup and sign up for ticket updates.',
-  robots: { index: false, follow: false },
-};
+export const metadata: Metadata = siteMetadata;
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (

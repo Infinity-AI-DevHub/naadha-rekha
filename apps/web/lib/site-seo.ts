@@ -1,0 +1,77 @@
+import type { Metadata } from 'next';
+
+const name = 'Naada Rekha';
+const title = 'Naada Rekha Live in Concert | නාද රේඛා';
+const description =
+  'Explore the Naada Rekha concert lineup and venue information, and sign up for ticket updates. Presented by VkV Design & Construction.';
+const image = {
+  url: '/naada-rekha-stage.jpg',
+  width: 1774,
+  height: 887,
+  alt: 'A concert crowd facing a stage lit in red and gold',
+};
+
+function readSiteOrigin(value: string | undefined): URL | undefined {
+  if (!value) return undefined;
+  const url = new URL(value);
+  if (
+    url.protocol !== 'https:' ||
+    url.username ||
+    url.password ||
+    url.pathname !== '/' ||
+    url.search ||
+    url.hash
+  ) {
+    throw new Error(
+      'NEXT_PUBLIC_SITE_URL must be an HTTPS origin with no path, credentials, query, or fragment.',
+    );
+  }
+  return url;
+}
+
+export const siteOrigin = readSiteOrigin(process.env.NEXT_PUBLIC_SITE_URL);
+const indexSetting = process.env.SITE_INDEXABLE ?? 'false';
+if (indexSetting !== 'true' && indexSetting !== 'false') {
+  throw new Error('SITE_INDEXABLE must be true or false.');
+}
+export const siteIndexable = indexSetting === 'true';
+if (siteIndexable && !siteOrigin) {
+  throw new Error('NEXT_PUBLIC_SITE_URL is required for an indexable build.');
+}
+
+export const siteMetadata: Metadata = {
+  title,
+  description,
+  applicationName: name,
+  robots: { index: siteIndexable, follow: siteIndexable },
+  ...(siteOrigin && {
+    metadataBase: siteOrigin,
+    alternates: { canonical: '/' },
+    openGraph: {
+      type: 'website',
+      url: '/',
+      siteName: name,
+      title,
+      description,
+      images: [image],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [image],
+    },
+  }),
+};
+
+export function websiteStructuredData() {
+  if (!siteIndexable || !siteOrigin) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name,
+    alternateName: 'නාද රේඛා',
+    url: siteOrigin.href,
+    inLanguage: 'en',
+  };
+}
